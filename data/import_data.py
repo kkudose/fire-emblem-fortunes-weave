@@ -33,7 +33,7 @@ SOURCE_INFO = {
     "Yuphas Temple": (
         "https://yuphastemple.com/gifts/",
         "database",
-        "Current data endpoint captured 2026-11-21; community-contributed data, with row-level provenance not documented.",
+        "Current data endpoint captured 2026-11-21; community-contributed data. Explicit Part III gift rows are retained with context and excluded from this Part I compilation.",
     ),
     "Dork": (
         None,
@@ -108,7 +108,8 @@ def source_records():
 
     for index, row in enumerate(read_csv(REFRESH / "yuphas-reactions.csv"), 2):
         add("Yuphas Temple", row["character"], row["gift"], row["source_tier_raw"],
-            score=row["source_score"], row=index, gift_raw=row["gift"])
+            score=row["source_score"], row=index, gift_raw=row["gift"],
+            context=row["source_context"])
 
     for index, row in enumerate(read_csv(REFRESH / "reaction-pair-evidence.csv"), 2):
         if row["Raider King"].strip():

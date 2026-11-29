@@ -127,19 +127,14 @@ This is one linearized working order consistent with the observations, not a cla
 These names have appeared in the working inventory or preference data but have not been placed by an order sequence or the screenshots:
 
 - Black Tail Feathers
-- Brined Fish Guts
-- Concentrated Garum
-- Desert Curios
 - Eastern Board Game
 - Eastern Love Story
 - Everyday Scenes
-- Honey Pastries
 - Legendary Garum
 - Meal Voucher
 - Morfis Almanac
 - Rare Southern Seeds
 - Ruin Relics
-- Shield Portrait
 - Solomon Coffee
 - Vihuela-Care Tools
 
@@ -155,6 +150,8 @@ These names have appeared in the working inventory or preference data but have n
 - **New user-supplied sequences:** Poems of the Greats → Wing Fletching → Full Sewing Kit; Smooth Garum → Alecto Garum → Rustic Ghosh; Yarc Milk → Honey Milk → Jamel Milk. These place Honey Milk and Alecto Garum in the compiled list and add the shown relative-order constraints for Wing Fletching.
 - **New user-supplied sequence:** Select Coffee → Pickled Bulbs → Home-Recipe Book. This places Pickled Bulbs between the named endpoints as a relative-order constraint; other gifts may occur between them.
 - **New user-supplied sequences:** Pastry Cookbook → Rare Spices → Herbal Recipe Guide; Blue-Rose Bouquet → Red Hair Clip → Eastern Earrings; Potted Vegetables → Strong Seasonings → Rare Spices → Herbal Recipe Guide. These place Rare Spices and Red Hair Clip in the working order; the sequences establish relative order only, not adjacency.
+- **New user-supplied sequences:** Honey Milk → Jamel Milk → Weak Cervi → Strong Cervi → Simple Pastries → Mellow Pastries → Fragrant Pastries → Honey Pastries → Coffee Pastries → Saraminian Sweets → Garum → Smooth Garum → Concentrated Garum → Alecto Garum → Sun Ghosh → Jade Ghosh → Southern Ghosh → Crimson Ghosh → Common Coffee → Select Coffee; Southern Coffee → Potted Vegetables → Rare Spices → Fódlan Tea → Eastern Tea Leaves → Magic-Trick Set → Sharp Fishhook → Dagda Beard Grass → Eastern Black Silk → Spirit Board Game → Eastern Earrings. These sequences add relative-order constraints; intervening gifts may occur between named items.
+- **New user-supplied sequences:** Pickled Vegetables → Brined Fish Guts → Home-Recipe Book; Flexible Fishing Rod → Desert Curios → Mane Ornament; Pack of Pastels → Shield Portrait → Portrait of Yu Phas. These sequences add relative-order constraints; intervening gifts may occur between named items.
 - **New user-supplied sequences:** Skin Balm → Decorative Arrows → Eastern Black Silk → Ahm Lu Cloth → Board-Game Tactics; Sturdy Rucksack → Divination Bagua → Dagda Beard Grass; Flower Painting → Portrait of Yu Phas. “Decorative arrow” is normalized to the catalog name Decorative Arrows, and “Dagda beard” to Dagda Beard Grass. The user identified Portrait of Yu Phas as the end of the gift list, so it is placed last; its status as the final item may not be certain.
 - **Linearization choices:** The exact relative slots of Strong Cervi vs Pure-White Cervi/Simple Pastries; Box of Treats vs Coffee Pastries/Saraminian Sweets; and Crimson Ghosh vs Special “Medicine” are not established. The numbered list picks one usable sequence where the evidence leaves these open.
 - **Repeated rows:** Repeated names at screenshot boundaries are continuity overlaps, not extra items. Across the screenshots, Jade Ghosh, Select Coffee, Dagda Beard Grass, Crimson Bull Figure, and Young Ghosh are each counted once. After Crimson Ghosh, the screenshot shows Young Shosh.

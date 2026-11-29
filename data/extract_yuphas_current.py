@@ -12,14 +12,15 @@ def main():
     rows = []
     for character, data in characters.items():
         for group in data.get('gifts', []):
+            context = 'Part III' if group.get('part') == 'III' else ''
             for tier in ('loved', 'liked'):
                 for gift, score in group.get(tier, []):
-                    rows.append((character, gift, tier, score))
+                    rows.append((character, gift, tier, score, context))
         for gift in data.get('disliked_gifts', []):
-            rows.append((character, gift, 'disliked', ''))
+            rows.append((character, gift, 'disliked', '', ''))
     with destination.open('w', encoding='utf-8', newline='') as f:
         writer = csv.writer(f, lineterminator='\n')
-        writer.writerow(['character', 'gift', 'source_tier_raw', 'source_score'])
+        writer.writerow(['character', 'gift', 'source_tier_raw', 'source_score', 'source_context'])
         writer.writerows(rows)
     print(f'extracted {len(rows)} Yuphas Temple rows across {len(characters)} characters')
 

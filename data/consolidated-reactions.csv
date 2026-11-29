@@ -215,7 +215,6 @@ Bertrand,Concentrated Garum,Really Liked,unverified,1,Yuphas Temple,false,false
 Bertrand,Crimson Bull Figure,Really Liked,unverified,1,Yuphas Temple,false,false
 Bertrand,Crimson Ghosh,Really Liked,unverified,1,Dork,false,false
 Bertrand,Dagda Beard Grass,Really Liked,verified,2,Altema; Yuphas Temple,false,false
-Bertrand,Decorative Arrows,Loved,unverified,1,Yuphas Temple,false,false
 Bertrand,Dual Fish Knives,Loved,unverified,1,Yuphas Temple,false,false
 Bertrand,Eastern Black Silk,Really Liked,verified,2,Altema; Dork,false,false
 Bertrand,Eastern Board Game,Loved,verified,2,Dork; Yuphas Temple,false,false
@@ -395,7 +394,7 @@ Cai,Arrowhead Gem,Really Liked,verified,4,Dork; Game8 JP; Raider King; Yuphas Te
 Cai,Brined Fish Guts,Really Liked,verified,2,Altema; Yuphas Temple,true,false
 Cai,Candy Crystals,Really Liked,verified,2,Altema; Dork,false,false
 Cai,Ceremonial Spear,Really Liked,verified,2,Dork; Yuphas Temple,false,false
-Cai,Crimson Bull Figure,Really Liked,verified,2,Dork; Yuphas Temple,false,false
+Cai,Crimson Bull Figure,Really Liked,unverified,1,Dork,false,false
 Cai,Crimson Ghosh,Really Liked,verified,4,Dork; Game8 JP; Raider King; Yuphas Temple,false,false
 Cai,Dagda Beard Grass,Really Liked,verified,3,Altema; Dork; Yuphas Temple,false,false
 Cai,Eastern Black Silk,Really Liked,verified,2,Altema; Dork,false,false
@@ -407,8 +406,8 @@ Cai,Herbal Recipe Guide,Really Liked,verified,1,Yuphas Temple,false,true
 Cai,History of a Master,Loved,verified,2,Dork; Yuphas Temple,false,false
 Cai,Horse-Grooming Kit,Really Liked,verified,3,Altema; Dork; Yuphas Temple,false,false
 Cai,Huge Fish Eyeball,Really Liked,verified,3,Altema; Dork; Yuphas Temple,false,false
-Cai,Jade Panther Figure,Really Liked,verified,2,Dork; Yuphas Temple,false,false
-Cai,Kitten Figurine,Really Liked,verified,2,Dork; Yuphas Temple,false,false
+Cai,Jade Panther Figure,Really Liked,unverified,1,Dork,false,false
+Cai,Kitten Figurine,Liked,verified,0,,false,true
 Cai,Legendary Garum,Loved,verified,2,Dork; Yuphas Temple,true,false
 Cai,Mane Ornament,Really Liked,verified,2,Dork; Yuphas Temple,false,false
 Cai,Meal Voucher,Loved,unverified,1,Yuphas Temple,false,false
@@ -421,18 +420,16 @@ Cai,Potted Vegetables,Really Liked,unverified,1,Yuphas Temple,false,false
 Cai,Protection Figurine,Really Liked,unverified,1,Dork,false,false
 Cai,Rancid Garum,Loved,verified,3,Dork; Raider King; Yuphas Temple,false,false
 Cai,Rare Southern Seeds,Loved,unverified,1,Yuphas Temple,false,false
-Cai,Rugged Blade,Really Liked,verified,2,Dork; Yuphas Temple,true,false
+Cai,Rugged Blade,Really Liked,unverified,1,Dork,false,false
 Cai,Sharp Dagger,Really Liked,unverified,1,Yuphas Temple,false,false
 Cai,Sharp Fishhook,Really Liked,verified,5,Altema; Dork; Game8 JP; Raider King; Yuphas Temple,false,false
-Cai,Shield Portrait,Loved,unverified,1,Yuphas Temple,false,false
 Cai,Solomon Coffee,Really Liked,verified,2,Altema; Dork,false,false
 Cai,Strategy Manuscript,Really Liked,verified,2,Dork; Yuphas Temple,true,false
-Cai,Sturdy Rucksack,Liked,verified,2,Altema; Dork,true,false
 Cai,Tales of Adventure,Loved,verified,2,Dork; Yuphas Temple,true,false
 Cai,Tome from Away,Really Liked,verified,2,Altema; Dork,false,false
 Cai,Training Bracelet,Liked,verified,2,Altema; Dork,true,false
-Cai,Training Pillar,Really Liked,verified,2,Dork; Yuphas Temple,false,false
-Cai,Training Weights,Really Liked,verified,2,Dork; Yuphas Temple,false,false
+Cai,Training Pillar,Really Liked,unverified,1,Dork,false,false
+Cai,Training Weights,Really Liked,unverified,1,Dork,false,false
 Catania,Ahm Lu Cloth,Loved,verified,3,Dork; Raider King; Yuphas Temple,true,false
 Catania,Antique Medal,Really Liked,unverified,1,Yuphas Temple,false,false
 Catania,Arrowhead Gem,Loved,verified,2,Raider King; Yuphas Temple,false,false
@@ -1511,7 +1508,7 @@ Jester,Black Tail Feathers,Really Liked,verified,2,Dork; Yuphas Temple,false,fal
 Jester,Board-Game Tactics,Really Liked,verified,4,Altema; Dork; Game8 JP; Yuphas Temple,true,false
 Jester,Bow Repair Kit,Really Liked,unverified,1,Yuphas Temple,false,false
 Jester,Candy Crystals,Really Liked,verified,2,Altema; Dork,false,false
-Jester,Ceremonial Spear,Really Liked,verified,5,Altema; Dork; Game8 JP; Redfreshet; Yuphas Temple,true,false
+Jester,Ceremonial Spear,Really Liked,verified,4,Altema; Dork; Game8 JP; Redfreshet,true,false
 Jester,Coffee Pastries,Really Liked,verified,3,Altema; Dork; Yuphas Temple,false,false
 Jester,Common Coffee,Really Liked,verified,5,Altema; Dork; Game8 JP; Redfreshet; Yuphas Temple,false,false
 Jester,Concentrated Garum,Really Liked,verified,2,Dork; Yuphas Temple,false,false
@@ -1686,66 +1683,60 @@ Klapka,Volcano Ghosh,Really Liked,verified,2,Altema; Yuphas Temple,true,false
 Klapka,Wing Fletching,Really Liked,unverified,1,Yuphas Temple,false,false
 Klapka,Young Ghosh,Really Liked,verified,2,Altema; Yuphas Temple,true,false
 Klapka,Young Shosh,Really Liked,verified,2,Altema; Yuphas Temple,true,false
-Leda,Ahm Lu Cloth,Really Liked,verified,2,Dork; Yuphas Temple,true,false
+Leda,Ahm Lu Cloth,Really Liked,unverified,1,Dork,false,false
 Leda,Aromatic Shosh,Really Liked,verified,3,Dork; Game8 JP; Yuphas Temple,true,false
-Leda,Arrowhead Gem,Loved,verified,3,Dork; Raider King; Yuphas Temple,false,false
-Leda,Black Tail Feathers,Really Liked,verified,2,Dork; Yuphas Temple,false,false
-Leda,Blue Shosh,Really Liked,verified,3,Dork; Game8 JP; Yuphas Temple,true,false
+Leda,Arrowhead Gem,Loved,verified,2,Dork; Raider King,false,false
+Leda,Black Tail Feathers,Really Liked,unverified,1,Dork,false,false
+Leda,Blue Shosh,Really Liked,verified,2,Dork; Game8 JP,true,false
 Leda,Brined Fish Guts,Really Liked,unverified,1,Yuphas Temple,false,false
-Leda,Candy Crystals,Really Liked,verified,2,Dork; Yuphas Temple,true,false
+Leda,Candy Crystals,Really Liked,unverified,1,Dork,false,false
 Leda,Ceremonial Spear,Really Liked,unverified,1,Dork,false,false
-Leda,Crafting Knives,Really Liked,unverified,1,Yuphas Temple,false,false
-Leda,Crimson Bull Figure,Really Liked,verified,2,Dork; Yuphas Temple,false,false
-Leda,Crimson Ghosh,Loved,verified,3,Dork; Raider King; Yuphas Temple,false,false
-Leda,Dagda Beard Grass,Really Liked,verified,2,Game8 JP; Yuphas Temple,true,false
-Leda,Decorative Arrows,Loved,unverified,1,Yuphas Temple,false,false
+Leda,Crimson Bull Figure,Really Liked,unverified,1,Dork,false,false
+Leda,Crimson Ghosh,Loved,verified,2,Dork; Raider King,false,false
+Leda,Dagda Beard Grass,Really Liked,unverified,1,Game8 JP,false,false
 Leda,Eastern Black Silk,Really Liked,verified,4,Dork; Game8 JP; Redfreshet; Yuphas Temple,true,false
 Leda,Eastern Board Game,Really Liked,unverified,1,Dork,false,false
 Leda,Eastern Earrings,Really Liked,verified,3,Game8 JP; Redfreshet; Yuphas Temple,true,false
 Leda,Eastern Tea Leaves,Really Liked,verified,2,Dork; Yuphas Temple,false,false
-Leda,Energizing Ghosh,Really Liked,verified,2,Dork; Yuphas Temple,false,false
+Leda,Energizing Ghosh,Really Liked,unverified,1,Dork,false,false
 Leda,Exquisite Ring,Really Liked,verified,2,Dork; Yuphas Temple,false,false
-Leda,Flower Painting,Loved,verified,2,Raider King; Yuphas Temple,true,false
-Leda,Full Sewing Kit,Really Liked,verified,2,Dork; Yuphas Temple,false,false
+Leda,Flower Painting,Really Liked,verified,2,Dork; Raider King,true,false
+Leda,Full Sewing Kit,Really Liked,unverified,1,Dork,false,false
 Leda,Gaudy Bangle,Really Liked,verified,3,Dork; Game8 JP; Yuphas Temple,true,false
 Leda,History of a Master,Loved,verified,2,Dork; Yuphas Temple,false,false
 Leda,Horse-Grooming Kit,Really Liked,verified,3,Dork; Game8 JP; Yuphas Temple,true,false
 Leda,Huge Fish Eyeball,Really Liked,verified,2,Game8 JP; Yuphas Temple,true,false
 Leda,Jade Ghosh,Really Liked,verified,4,Dork; Game8 JP; Redfreshet; Yuphas Temple,false,false
-Leda,Jade Panther Figure,Really Liked,verified,2,Dork; Yuphas Temple,false,false
-Leda,Kitten Figurine,Really Liked,verified,3,Dork; Game8 JP; Yuphas Temple,true,false
+Leda,Jade Panther Figure,Really Liked,unverified,1,Dork,false,false
+Leda,Kitten Figurine,Really Liked,verified,2,Dork; Game8 JP,true,false
 Leda,Legendary Garum,Loved,verified,2,Dork; Yuphas Temple,false,false
-Leda,Light Shosh,Really Liked,verified,2,Dork; Yuphas Temple,false,false
-Leda,Magic-Trick Set,Really Liked,verified,2,Game8 JP; Yuphas Temple,true,false
-Leda,Mane Ornament,Really Liked,verified,2,Dork; Yuphas Temple,false,false
-Leda,Mature Ghosh,Really Liked,verified,3,Dork; Game8 JP; Yuphas Temple,true,false
-Leda,Mature Shosh,Really Liked,verified,3,Dork; Game8 JP; Yuphas Temple,true,false
-Leda,Meal Voucher,Loved,unverified,1,Yuphas Temple,false,false
+Leda,Light Shosh,Really Liked,unverified,1,Dork,false,false
+Leda,Magic-Trick Set,Really Liked,unverified,1,Game8 JP,false,false
+Leda,Mane Ornament,Really Liked,unverified,1,Dork,false,false
+Leda,Mature Ghosh,Really Liked,verified,2,Dork; Game8 JP,true,false
+Leda,Mature Shosh,Really Liked,verified,2,Dork; Game8 JP,true,false
 Leda,Meaty Delicacy,Really Liked,verified,3,Dork; Game8 JP; Yuphas Temple,true,false
 Leda,Morfis Almanac,Really Liked,unverified,1,Dork,false,false
 Leda,Pack of Pastels,Really Liked,verified,2,Game8 JP; Yuphas Temple,true,false
-Leda,Pegasus Panorama,Really Liked,unverified,1,Yuphas Temple,true,false
+Leda,Pegasus Panorama,Really Liked,unverified,1,Yuphas Temple,false,false
 Leda,Portrait of Yu Phas,Loved,verified,3,Dork; Raider King; Yuphas Temple,false,false
-Leda,Red Hair Clip,Loved,unverified,1,Yuphas Temple,false,false
 Leda,Rugged Blade,Really Liked,unverified,1,Dork,false,false
-Leda,Rustic Ghosh,Really Liked,verified,3,Dork; Game8 JP; Yuphas Temple,true,false
+Leda,Rustic Ghosh,Really Liked,verified,2,Dork; Game8 JP,true,false
 Leda,Secret Ghosh,Really Liked,verified,3,Dork; Game8 JP; Yuphas Temple,true,false
-Leda,Sharp Dagger,Really Liked,unverified,1,Yuphas Temple,false,false
 Leda,Shield Portrait,Really Liked,unverified,1,Yuphas Temple,false,false
 Leda,Skin Balm,Really Liked,verified,2,Dork; Yuphas Temple,false,false
 Leda,Solomon Coffee,Really Liked,unverified,1,Dork,false,false
 Leda,Southern Ghosh,Really Liked,verified,3,Dork; Game8 JP; Yuphas Temple,true,false
-Leda,Special “Medicine”,Loved,verified,2,Dork; Yuphas Temple,false,false
-Leda,Sun Ghosh,Really Liked,verified,3,Dork; Game8 JP; Yuphas Temple,true,false
+Leda,Special “Medicine”,Loved,unverified,1,Dork,false,false
+Leda,Sun Ghosh,Really Liked,verified,2,Dork; Game8 JP,true,false
 Leda,Tales of Adventure,Loved,verified,3,Dork; Raider King; Yuphas Temple,false,false
-Leda,The Works of Dante,Really Liked,unverified,1,Yuphas Temple,false,false
 Leda,Tome from Away,Really Liked,unverified,1,Dork,false,false
 Leda,Trader’s Handbook,Really Liked,verified,2,Game8 JP; Redfreshet,true,false
 Leda,Training Bracelet,Really Liked,verified,2,Game8 JP; Yuphas Temple,false,false
 Leda,Vihuela-Care Tools,Really Liked,unverified,1,Yuphas Temple,false,false
 Leda,Volcano Ghosh,Really Liked,verified,3,Game8 JP; Redfreshet; Yuphas Temple,true,false
-Leda,Young Ghosh,Really Liked,verified,3,Dork; Game8 JP; Yuphas Temple,true,false
-Leda,Young Shosh,Really Liked,verified,2,Dork; Yuphas Temple,false,false
+Leda,Young Ghosh,Really Liked,verified,2,Dork; Game8 JP,true,false
+Leda,Young Shosh,Really Liked,unverified,1,Dork,false,false
 Lilian,Ahm Lu Cloth,Really Liked,verified,2,Altema; Dork,true,false
 Lilian,Antique Medal,Really Liked,verified,2,Dork; Yuphas Temple,false,false
 Lilian,Arrowhead Gem,Loved,verified,2,Dork; Yuphas Temple,true,false
@@ -1810,9 +1801,8 @@ Loretta,Box of Treats,Really Liked,verified,2,Dork; Yuphas Temple,false,false
 Loretta,Candy Crystals,Loved,verified,2,Dork; Yuphas Temple,true,false
 Loretta,Ceremonial Spear,Loved,verified,3,Dork; Raider King; Yuphas Temple,false,false
 Loretta,Coffee Pastries,Liked,verified,0,,false,true
-Loretta,Crafting Knives,Really Liked,unverified,1,Yuphas Temple,false,false
 Loretta,Crimson Ghosh,Really Liked,verified,4,Dork; Game8 JP; Raider King; Yuphas Temple,true,false
-Loretta,Dual Fish Knives,Loved,verified,2,Dork; Yuphas Temple,false,false
+Loretta,Dual Fish Knives,Loved,unverified,1,Dork,false,false
 Loretta,Eastern Black Silk,Really Liked,verified,3,Altema; Dork; Raider King,false,false
 Loretta,Eastern Board Game,Really Liked,unverified,1,Dork,false,false
 Loretta,Eastern Tea Leaves,Really Liked,verified,2,Altema; Dork,false,false
@@ -1840,7 +1830,6 @@ Loretta,Strategy Manuscript,Loved,verified,2,Dork; Yuphas Temple,true,false
 Loretta,Sturdy Rucksack,Really Liked,verified,2,Altema; Yuphas Temple,true,false
 Loretta,Tales of Adventure,Loved,verified,2,Dork; Yuphas Temple,false,false
 Loretta,Tome from Away,Really Liked,unverified,1,Dork,false,false
-Loretta,Training Bracelet,Liked,verified,2,Altema; Dork,true,false
 Loretta,Training Pillar,Really Liked,verified,3,Dork; Game8 JP; Yuphas Temple,true,false
 Loretta,Training Weights,Really Liked,verified,3,Dork; Game8 JP; Yuphas Temple,true,false
 Loretta,Wing Fletching,Really Liked,verified,2,Altema; Yuphas Temple,true,false
@@ -1948,7 +1937,7 @@ Lysander,Morfis Almanac,Really Liked,unverified,1,Dork,false,false
 Lysander,Pack of Pastels,Really Liked,verified,2,Altema; Yuphas Temple,false,false
 Lysander,Pegasus Panorama,Loved,verified,2,Raider King; Yuphas Temple,false,false
 Lysander,Portrait of Yu Phas,Loved,verified,3,Dork; Raider King; Yuphas Temple,false,false
-Lysander,Protection Figurine,Really Liked,unverified,1,Yuphas Temple,false,false
+Lysander,Protection Figurine,Really Liked,verified,1,Yuphas Temple,false,true
 Lysander,Rancid Garum,Loved,unverified,1,Dork,false,false
 Lysander,Rare Southern Seeds,Loved,unverified,1,Yuphas Temple,false,false
 Lysander,Red-Rose Bouquet,Really Liked,unverified,1,Yuphas Temple,false,false
@@ -2090,33 +2079,27 @@ Mikaela,Volcano Ghosh,Really Liked,verified,3,Altema; Game8 JP; Redfreshet,true,
 Mikaela,Wing Fletching,Really Liked,verified,3,Altema; Game8 JP; Yuphas Temple,true,false
 Mikaela,Young Ghosh,Really Liked,verified,5,Altema; Dork; Game8 JP; Redfreshet; Yuphas Temple,false,false
 Mikaela,Young Shosh,Really Liked,verified,3,Altema; Dork; Yuphas Temple,false,false
-Mu,Ahm Lu Cloth,Really Liked,verified,2,Altema; Dork,true,false
+Mu,Ahm Lu Cloth,Really Liked,verified,2,Altema; Dork,false,false
 Mu,Alecto Garum,Really Liked,unverified,1,Yuphas Temple,false,false
 Mu,Arrowhead Gem,Really Liked,verified,5,Altema; Dork; Game8 JP; Raider King; Yuphas Temple,true,false
-Mu,Black Tail Feathers,Really Liked,verified,2,Dork; Yuphas Temple,false,false
+Mu,Black Tail Feathers,Really Liked,unverified,1,Dork,false,false
 Mu,Blue-Rose Bouquet,Really Liked,verified,2,Altema; Yuphas Temple,true,false
-Mu,Board-Game Tactics,Really Liked,unverified,1,Yuphas Temple,false,false
 Mu,Box of Treats,Really Liked,verified,2,Dork; Yuphas Temple,false,false
 Mu,Candy Crystals,Loved,verified,3,Dork; Raider King; Yuphas Temple,false,false
 Mu,Ceremonial Spear,Really Liked,unverified,1,Dork,false,false
 Mu,Coffee Pastries,Really Liked,verified,2,Dork; Yuphas Temple,false,false
 Mu,Common Coffee,Really Liked,verified,5,Altema; Dork; Game8 JP; Redfreshet; Yuphas Temple,false,false
 Mu,Concentrated Garum,Really Liked,unverified,1,Yuphas Temple,false,false
-Mu,Decorative Arrows,Liked,verified,2,Altema; Dork,true,false
 Mu,Dual Fish Knives,Loved,unverified,1,Yuphas Temple,false,false
-Mu,Eastern Black Silk,Really Liked,verified,2,Altema; Dork,true,false
+Mu,Eastern Black Silk,Really Liked,verified,2,Altema; Dork,false,false
 Mu,Eastern Board Game,Really Liked,unverified,1,Dork,false,false
-Mu,Eastern Earrings,Liked,verified,2,Altema; Dork,true,false
 Mu,Eastern Love Story,Loved,verified,2,Dork; Yuphas Temple,false,false
 Mu,Eastern Tea Leaves,Loved,verified,2,Dork; Yuphas Temple,true,false
-Mu,Everyday Scenes,Really Liked,unverified,1,Yuphas Temple,false,false
-Mu,Exquisite Ring,Liked,verified,2,Altema; Dork,true,false
-Mu,Flower Painting,Loved,verified,2,Dork; Yuphas Temple,false,false
+Mu,Flower Painting,Loved,unverified,1,Dork,false,false
 Mu,Fodlan Tea,Loved,verified,2,Dork; Yuphas Temple,false,false
 Mu,Fragrant Pastries,Really Liked,verified,2,Dork; Yuphas Temple,false,false
 Mu,Full Sewing Kit,Really Liked,verified,3,Altema; Dork; Yuphas Temple,false,false
 Mu,Garum,Really Liked,verified,3,Game8 JP; Redfreshet; Yuphas Temple,true,false
-Mu,Gaudy Bangle,Liked,verified,2,Altema; Dork,true,false
 Mu,Ginji Cervi,Really Liked,verified,2,Dork; Yuphas Temple,false,false
 Mu,Herbal Recipe Guide,Really Liked,verified,3,Altema; Dork; Yuphas Temple,false,false
 Mu,History of a Master,Loved,verified,2,Dork; Yuphas Temple,false,false
@@ -2129,7 +2112,7 @@ Mu,Legendary Garum,Loved,verified,2,Dork; Yuphas Temple,false,false
 Mu,Magic-Trick Set,Really Liked,verified,2,Dork; Yuphas Temple,false,false
 Mu,Mature Dried Cervi,Really Liked,verified,2,Dork; Yuphas Temple,false,false
 Mu,Mellow Pastries,Really Liked,verified,2,Dork; Yuphas Temple,false,false
-Mu,Morfis Almanac,Really Liked,verified,2,Dork; Raider King,true,false
+Mu,Morfis Almanac,Really Liked,verified,2,Dork; Raider King,false,false
 Mu,Morfis Tea,Really Liked,verified,4,Altema; Dork; Game8 JP; Redfreshet,true,false
 Mu,Niiza Garum,Really Liked,unverified,1,Yuphas Temple,false,false
 Mu,Odd Vegetable Seeds,Loved,verified,2,Dork; Yuphas Temple,false,false
@@ -2137,7 +2120,7 @@ Mu,Orgus Coffee,Really Liked,verified,3,Dork; Raider King; Yuphas Temple,false,f
 Mu,Outdoor Cooking Set,Really Liked,verified,3,Altema; Game8 JP; Yuphas Temple,true,false
 Mu,Pack of Pastels,Really Liked,verified,2,Dork; Yuphas Temple,false,false
 Mu,Pastry Cookbook,Really Liked,verified,2,Dork; Yuphas Temple,false,false
-Mu,Pegasus Panorama,Loved,verified,2,Dork; Yuphas Temple,true,false
+Mu,Pegasus Panorama,Loved,unverified,1,Dork,false,false
 Mu,Pickled Bulbs,Really Liked,verified,3,Altema; Dork; Yuphas Temple,false,false
 Mu,Pickled Vegetables,Really Liked,verified,4,Altema; Dork; Game8 JP; Yuphas Temple,true,false
 Mu,Poems of the Greats,Really Liked,verified,2,Altema; Yuphas Temple,true,false
@@ -2146,31 +2129,19 @@ Mu,Potted Vegetables,Really Liked,verified,2,Dork; Yuphas Temple,false,false
 Mu,Protection Figurine,Really Liked,verified,3,Altema; Dork; Yuphas Temple,false,false
 Mu,Pure-White Cervi,Really Liked,verified,3,Dork; Game8 JP; Yuphas Temple,true,false
 Mu,Rare Southern Seeds,Loved,unverified,1,Dork,false,false
-Mu,Red Hair Clip,Loved,unverified,1,Yuphas Temple,false,false
-Mu,Rugged Blade,Really Liked,verified,2,Dork; Yuphas Temple,true,false
+Mu,Rugged Blade,Really Liked,unverified,1,Dork,false,false
 Mu,Saraminian Sweets,Really Liked,verified,5,Dork; Game8 JP; Raider King; Redfreshet; Yuphas Temple,false,false
-Mu,School Scandal,Liked,verified,2,Altema; Dork,true,false
 Mu,Select Coffee,Really Liked,verified,3,Altema; Dork; Yuphas Temple,false,false
-Mu,Shield Portrait,Loved,verified,2,Dork; Yuphas Temple,false,false
+Mu,Shield Portrait,Loved,unverified,1,Dork,false,false
 Mu,Simple Pastries,Really Liked,verified,2,Dork; Yuphas Temple,false,false
 Mu,Skin Balm,Really Liked,verified,2,Dork; Yuphas Temple,false,false
 Mu,Smooth Garum,Really Liked,unverified,1,Yuphas Temple,false,false
 Mu,Solomon Coffee,Loved,verified,2,Dork; Yuphas Temple,false,false
 Mu,Southern Coffee,Really Liked,verified,2,Dork; Yuphas Temple,false,false
-Mu,Strategy Manuscript,Loved,unverified,1,Yuphas Temple,false,false
 Mu,Strong Cervi,Really Liked,verified,2,Dork; Yuphas Temple,false,false
-Mu,Sturdy Rucksack,Liked,verified,2,Altema; Dork,true,false
 Mu,Tales of Adventure,Loved,verified,3,Dork; Raider King; Yuphas Temple,false,false
-Mu,Tales of the Arena,Liked,verified,2,Altema; Dork,true,false
 Mu,The Knight’s Suitors,Really Liked,verified,2,Altema; Yuphas Temple,true,false
-Mu,The Works of Dante,Liked,verified,2,Altema; Dork,true,false
-Mu,Thick Foreign Tome,Really Liked,unverified,1,Yuphas Temple,false,false
-Mu,Tome from Away,Really Liked,verified,2,Dork; Yuphas Temple,true,false
-Mu,Trader’s Handbook,Really Liked,unverified,1,Yuphas Temple,false,false
-Mu,Training Bracelet,Liked,verified,2,Altema; Dork,true,false
-Mu,Training Pillar,Liked,verified,2,Altema; Dork,true,false
-Mu,Training Weights,Really Liked,unverified,1,Yuphas Temple,false,false
-Mu,Vihuela-Care Tools,Really Liked,unverified,1,Yuphas Temple,false,false
+Mu,Tome from Away,Really Liked,unverified,1,Dork,false,false
 Mu,Village Recipes,Really Liked,verified,2,Altema; Yuphas Temple,true,false
 Mu,Weak Cervi,Really Liked,verified,4,Dork; Game8 JP; Redfreshet; Yuphas Temple,false,false
 Mu,Yarc Milk,Really Liked,verified,3,Dork; Game8 JP; Yuphas Temple,true,false
@@ -2629,7 +2600,6 @@ Peppe,Training Weights,Really Liked,verified,2,Game8 JP; Yuphas Temple,true,fals
 Peppe,Village Recipes,Really Liked,verified,3,Altema; Dork; Yuphas Temple,false,false
 Peppe,Wing Fletching,Really Liked,verified,2,Altema; Yuphas Temple,true,false
 Peter,Ahm Lu Cloth,Really Liked,unverified,1,Dork,false,false
-Peter,Alecto Garum,Really Liked,unverified,1,Yuphas Temple,false,false
 Peter,Arrowhead Gem,Really Liked,verified,2,Dork; Yuphas Temple,true,false
 Peter,Black Tail Feathers,Really Liked,unverified,1,Yuphas Temple,false,false
 Peter,Bow Repair Kit,Really Liked,verified,2,Dork; Yuphas Temple,false,false
@@ -2637,11 +2607,10 @@ Peter,Box of Treats,Really Liked,verified,2,Dork; Yuphas Temple,false,false
 Peter,Candy Crystals,Loved,verified,2,Dork; Yuphas Temple,false,false
 Peter,Ceremonial Spear,Really Liked,unverified,1,Dork,false,false
 Peter,Coffee Pastries,Really Liked,verified,3,Altema; Game8 JP; Yuphas Temple,true,false
-Peter,Concentrated Garum,Really Liked,unverified,1,Yuphas Temple,false,false
 Peter,Crimson Ghosh,Really Liked,unverified,1,Dork,false,false
 Peter,Dagda Beard Grass,Really Liked,verified,4,Altema; Dork; Game8 JP; Yuphas Temple,true,false
 Peter,Decorative Arrows,Loved,verified,2,Dork; Yuphas Temple,false,false
-Peter,Dual Fish Knives,Really Liked,unverified,1,Yuphas Temple,true,false
+Peter,Dual Fish Knives,Really Liked,unverified,1,Yuphas Temple,false,false
 Peter,Eastern Black Silk,Really Liked,unverified,1,Dork,false,false
 Peter,Eastern Board Game,Really Liked,unverified,1,Dork,false,false
 Peter,Eastern Tea Leaves,Really Liked,verified,2,Dork; Yuphas Temple,false,false
@@ -2651,27 +2620,21 @@ Peter,Garum,Liked,verified,1,Redfreshet,false,true
 Peter,Ginji Cervi,Really Liked,verified,4,Altema; Dork; Game8 JP; Yuphas Temple,true,false
 Peter,Herbal Recipe Guide,Really Liked,verified,2,Altema; Yuphas Temple,false,false
 Peter,History of a Master,Loved,verified,2,Dork; Yuphas Temple,false,false
-Peter,Home-Recipe Book,Liked,verified,2,Altema; Dork,true,false
 Peter,Honey Milk,Really Liked,verified,3,Altema; Dork; Yuphas Temple,false,false
 Peter,Honey Pastries,Really Liked,verified,4,Altema; Dork; Game8 JP; Yuphas Temple,true,false
-Peter,Horse-Grooming Kit,Liked,verified,2,Altema; Dork,true,false
 Peter,Jamel Milk,Really Liked,verified,3,Dork; Game8 JP; Yuphas Temple,false,true
 Peter,Joint-Relief Gloves,Really Liked,verified,2,Dork; Yuphas Temple,false,false
 Peter,Kitten Figurine,Really Liked,verified,4,Altema; Dork; Game8 JP; Yuphas Temple,true,false
 Peter,Legendary Garum,Loved,verified,2,Dork; Yuphas Temple,false,false
 Peter,Magic-Trick Set,Really Liked,verified,3,Altema; Dork; Yuphas Temple,false,false
-Peter,Mane Ornament,Really Liked,unverified,1,Yuphas Temple,false,false
 Peter,Mature Dried Cervi,Really Liked,verified,3,Dork; Game8 JP; Yuphas Temple,true,false
 Peter,Meal Voucher,Loved,unverified,1,Yuphas Temple,false,false
 Peter,Meaty Delicacy,Really Liked,verified,2,Dork; Yuphas Temple,false,false
 Peter,Mellow Pastries,Really Liked,verified,2,Dork; Yuphas Temple,false,false
 Peter,Morfis Almanac,Really Liked,unverified,1,Dork,false,false
-Peter,Niiza Garum,Really Liked,unverified,1,Yuphas Temple,false,false
 Peter,Odd Vegetable Seeds,Loved,unverified,1,Yuphas Temple,false,false
-Peter,Outdoor Cooking Set,Really Liked,unverified,1,Yuphas Temple,false,false
 Peter,Pack of Pastels,Really Liked,verified,2,Altema; Yuphas Temple,true,false
 Peter,Pastry Cookbook,Really Liked,verified,4,Altema; Dork; Game8 JP; Yuphas Temple,true,false
-Peter,Pegasus Panorama,Loved,unverified,1,Yuphas Temple,false,false
 Peter,Poems of the Greats,Loved,unverified,1,Yuphas Temple,false,false
 Peter,Portrait of Yu Phas,Loved,verified,2,Dork; Yuphas Temple,false,false
 Peter,Potted Vegetables,Really Liked,verified,2,Altema; Yuphas Temple,false,false
@@ -2686,12 +2649,10 @@ Peter,School Scandal,Really Liked,unverified,1,Yuphas Temple,false,false
 Peter,Simple Pastries,Really Liked,verified,4,Altema; Dork; Game8 JP; Yuphas Temple,true,false
 Peter,Smooth Garum,Liked,verified,0,,false,true
 Peter,Strong Cervi,Really Liked,verified,5,Altema; Dork; Game8 JP; Redfreshet; Yuphas Temple,false,false
-Peter,Strong Seasonings,Really Liked,unverified,1,Yuphas Temple,false,false
 Peter,Tales of Adventure,Loved,verified,2,Dork; Yuphas Temple,false,false
 Peter,Tales of the Arena,Really Liked,unverified,1,Yuphas Temple,false,false
 Peter,The Knight’s Suitors,Really Liked,unverified,1,Yuphas Temple,false,false
 Peter,Tome from Away,Really Liked,unverified,1,Dork,false,false
-Peter,Village Recipes,Liked,verified,2,Altema; Dork,true,false
 Peter,Weak Cervi,Really Liked,verified,4,Altema; Dork; Game8 JP; Yuphas Temple,true,false
 Peter,Wing Fletching,Really Liked,verified,4,Altema; Dork; Game8 JP; Yuphas Temple,true,false
 Peter,Yarc Milk,Really Liked,verified,4,Altema; Dork; Game8 JP; Yuphas Temple,true,false
@@ -2761,7 +2722,7 @@ Sha Lan,Eastern Black Silk,Really Liked,verified,2,Altema; Dork,true,false
 Sha Lan,Eastern Board Game,Really Liked,unverified,1,Dork,false,false
 Sha Lan,Eastern Earrings,Loved,verified,2,Dork; Yuphas Temple,true,false
 Sha Lan,Eastern Tea Leaves,Really Liked,verified,2,Dork; Yuphas Temple,false,false
-Sha Lan,Energizing Ghosh,Really Liked,verified,3,Game8 JP; Redfreshet; Yuphas Temple,true,false
+Sha Lan,Energizing Ghosh,Really Liked,verified,2,Game8 JP; Redfreshet,true,false
 Sha Lan,Everyday Scenes,Really Liked,unverified,1,Yuphas Temple,false,false
 Sha Lan,Exquisite Ring,Really Liked,verified,3,Altema; Dork; Yuphas Temple,false,false
 Sha Lan,Flower Painting,Loved,verified,2,Dork; Yuphas Temple,false,false
@@ -2806,7 +2767,7 @@ Sha Lan,Skin Balm,Really Liked,verified,2,Dork; Yuphas Temple,false,false
 Sha Lan,Smooth Garum,Really Liked,verified,2,Dork; Yuphas Temple,false,true
 Sha Lan,Solomon Coffee,Loved,verified,2,Dork; Yuphas Temple,false,false
 Sha Lan,Southern Coffee,Really Liked,verified,2,Dork; Yuphas Temple,false,false
-Sha Lan,Special “Medicine”,Loved,verified,0,,true,true
+Sha Lan,Special “Medicine”,Loved,verified,0,,false,true
 Sha Lan,Strong Seasonings,Really Liked,verified,3,Altema; Dork; Yuphas Temple,false,false
 Sha Lan,Sturdy Rucksack,Really Liked,verified,2,Altema; Yuphas Temple,true,false
 Sha Lan,Tales of Adventure,Loved,verified,2,Dork; Yuphas Temple,true,false
@@ -3175,31 +3136,24 @@ Theodora,Shield Portrait,Really Liked,unverified,1,Yuphas Temple,false,false
 Theodora,Solomon Coffee,Really Liked,unverified,1,Dork,false,false
 Theodora,Training Bracelet,Liked,verified,2,Altema; Dork,true,false
 Theodora,Wing Fletching,Liked,verified,2,Altema; Dork,true,false
-Tialla,Ahm Lu Cloth,Really Liked,verified,3,Altema; Dork; Raider King,true,false
+Tialla,Ahm Lu Cloth,Really Liked,verified,3,Altema; Dork; Raider King,false,false
 Tialla,Alecto Garum,Really Liked,verified,4,Altema; Dork; Game8 JP; Yuphas Temple,true,false
-Tialla,Arrowhead Gem,Really Liked,verified,3,Altema; Dork; Raider King,true,false
-Tialla,Black Tail Feathers,Really Liked,unverified,1,Yuphas Temple,false,false
+Tialla,Arrowhead Gem,Really Liked,verified,3,Altema; Dork; Raider King,false,false
 Tialla,Blue-Rose Bouquet,Really Liked,verified,6,Altema; Dork; Game8 JP; Raider King; Redfreshet; Yuphas Temple,true,false
 Tialla,Board-Game Tactics,Really Liked,verified,4,Altema; Dork; Raider King; Yuphas Temple,false,false
 Tialla,Candy Crystals,Really Liked,verified,2,Altema; Dork,false,false
 Tialla,Ceremonial Spear,Really Liked,verified,3,Altema; Dork; Raider King,false,false
 Tialla,Concentrated Garum,Really Liked,verified,3,Dork; Raider King; Yuphas Temple,false,false
-Tialla,Decorative Arrows,Loved,unverified,1,Yuphas Temple,false,false
 Tialla,Dual Fish Knives,Loved,verified,3,Dork; Raider King; Yuphas Temple,true,false
-Tialla,Eastern Black Silk,Really Liked,verified,3,Altema; Dork; Raider King,true,false
+Tialla,Eastern Black Silk,Really Liked,verified,3,Altema; Dork; Raider King,false,false
 Tialla,Eastern Board Game,Loved,verified,2,Raider King; Yuphas Temple,false,false
-Tialla,Eastern Earrings,Loved,unverified,1,Yuphas Temple,false,false
 Tialla,Eastern Love Story,Loved,verified,2,Dork; Yuphas Temple,true,false
 Tialla,Eastern Tea Leaves,Really Liked,verified,2,Dork; Yuphas Temple,true,false
 Tialla,Ebony Game Board,Loved,verified,2,Raider King; Yuphas Temple,false,false
 Tialla,Everyday Scenes,Really Liked,verified,2,Dork; Yuphas Temple,false,false
-Tialla,Exquisite Ring,Liked,verified,2,Altema; Dork,true,false
-Tialla,Flexible Fishing Rod,Really Liked,unverified,1,Yuphas Temple,false,false
 Tialla,Flower Painting,Loved,verified,3,Dork; Raider King; Yuphas Temple,false,false
 Tialla,Fodlan Tea,Loved,verified,2,Dork; Yuphas Temple,true,false
-Tialla,Full Sewing Kit,Really Liked,unverified,1,Yuphas Temple,false,false
 Tialla,Garum,Really Liked,verified,6,Altema; Dork; Game8 JP; Raider King; Redfreshet; Yuphas Temple,false,false
-Tialla,Gaudy Bangle,Liked,verified,2,Altema; Dork,true,false
 Tialla,Ginji Cervi,Really Liked,verified,3,Dork; Game8 JP; Yuphas Temple,true,false
 Tialla,Herbal Recipe Guide,Really Liked,verified,5,Altema; Dork; Game8 JP; Raider King; Yuphas Temple,true,false
 Tialla,History of a Master,Loved,verified,2,Dork; Yuphas Temple,false,false
@@ -3224,11 +3178,9 @@ Tialla,Protection Figurine,Really Liked,verified,4,Altema; Dork; Raider King; Yu
 Tialla,Pure-White Cervi,Really Liked,verified,2,Altema; Yuphas Temple,true,false
 Tialla,Rare Southern Seeds,Loved,verified,2,Dork; Yuphas Temple,false,false
 Tialla,Rare Spices,Really Liked,verified,2,Dork; Yuphas Temple,false,false
-Tialla,Red Hair Clip,Loved,unverified,1,Yuphas Temple,false,false
 Tialla,Red-Rose Bouquet,Really Liked,verified,3,Altema; Dork; Yuphas Temple,false,false
 Tialla,Rugged Blade,Really Liked,verified,2,Altema; Dork,false,false
 Tialla,School Scandal,Loved,verified,2,Dork; Yuphas Temple,true,false
-Tialla,Sharp Fishhook,Liked,verified,2,Altema; Dork,true,false
 Tialla,Skin Balm,Really Liked,verified,2,Raider King; Yuphas Temple,true,false
 Tialla,Smooth Garum,Really Liked,verified,4,Altema; Dork; Game8 JP; Yuphas Temple,true,false
 Tialla,Solomon Coffee,Really Liked,unverified,1,Dork,false,false
@@ -3243,7 +3195,6 @@ Tialla,The Works of Dante,Really Liked,verified,4,Altema; Dork; Raider King; Yup
 Tialla,Thick Foreign Tome,Really Liked,verified,4,Altema; Dork; Raider King; Yuphas Temple,false,false
 Tialla,Tome from Away,Loved,verified,3,Dork; Raider King; Yuphas Temple,false,false
 Tialla,Trader’s Handbook,Really Liked,verified,4,Altema; Dork; Game8 JP; Yuphas Temple,true,true
-Tialla,Training Bracelet,Liked,verified,2,Altema; Dork,true,false
 Tialla,Village Recipes,Really Liked,verified,4,Altema; Dork; Game8 JP; Yuphas Temple,false,true
 Tialla,Weak Cervi,Really Liked,verified,5,Altema; Dork; Game8 JP; Redfreshet; Yuphas Temple,false,false
 Tialla,Yarc Milk,Really Liked,verified,2,Game8 JP; Yuphas Temple,true,false

@@ -233,4 +233,4 @@ These were the pre-exclusion totals and are superseded by the latest policy belo
 
 ### Yuphas Temple data restored
 
-Yuphas Temple is eligible again by user instruction dated 2026-11-21. Its archived 1,778 reaction assignments are included as source-specific records in `data/gifts.sqlite`; this change does not by itself alter the current guide tiers or confidence flags.
+Yuphas Temple is eligible again by user instruction dated 2026-11-21. The current endpoint has 3,473 assignments, including 512 explicitly tagged Part III. Those rows are retained in `data/gifts.sqlite` with `source_context=Part III` and excluded from the Part I compilation; Part I/II and unmarked assignments remain eligible.
