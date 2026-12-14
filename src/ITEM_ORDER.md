@@ -21,106 +21,114 @@ This is one linearized working order consistent with the observations, not a cla
 9. Simple Pastries
 10. Mellow Pastries
 11. Fragrant Pastries
-12. Coffee Pastries
-13. Saraminian Sweets
-14. Box of Treats
-15. Candy Crystals
-16. Garum
-17. Smooth Garum
-18. Alecto Garum
-19. Niiza Garum
-20. Rancid Garum
-21. Young Ghosh
-22. Mature Ghosh
-23. Sun Ghosh
-24. Energizing Ghosh
-25. Rustic Ghosh
-26. Jade Ghosh
-27. Secret Ghosh
-28. Southern Ghosh
-29. Volcano Ghosh
-30. Crimson Ghosh
-31. Special “Medicine”
-32. Young Shosh
-33. Mature Shosh
-34. Light Shosh
-35. Blue Shosh
-36. Aromatic Shosh
-37. Common Coffee
-38. Select Coffee
-39. Pickled Bulbs
-40. Southern Coffee
-41. Orgus Coffee
-42. Pickled Vegetables
-43. Potted Vegetables
-44. Meaty Delicacy
-45. Huge Fish Eyeball
-46. Odd Vegetable Seeds
-47. Outdoor Cooking Set
-48. Strong Seasonings
-49. Home-Recipe Book
-50. Pastry Cookbook
-51. Rare Spices
-52. Herbal Recipe Guide
-53. Village Recipes
-54. Morfis Tea
-55. Fodlan Tea
-56. Eastern Tea Leaves
-57. Kitten Figurine
-58. Magic-Trick Set
-59. Protection Figurine
-60. Flexible Fishing Rod
-61. Bow Repair Kit
-62. Sharp Fishhook
-63. Sturdy Rucksack
-64. Divination Bagua
-65. Mane Ornament
-66. Dagda Beard Grass
-67. Crimson Bull Figure
-68. Jade Panther Figure
-69. The Works of Dante
-70. Horse-Grooming Kit
-71. The Knight’s Suitors
-72. Trader’s Handbook
-73. Thick Foreign Tome
-74. Tales of the Arena
-75. Poems of the Greats
-76. Wing Fletching
-77. School Scandal
-78. Tome from Away
-79. Strategy Manuscript
-80. Tales of Adventure
-81. Sharp Dagger
-82. Crafting Knives
-83. Dual Fish Knives
-84. Rugged Blade
-85. Ceremonial Spear
-86. Training Weights
-87. Training Pillar
-88. Training Bracelet
-89. Antique Medal
-90. Imitation Medal
-91. Joint-Relief Gloves
-92. History of a Master
-93. Full Sewing Kit
-94. Skin Balm
-95. Decorative Arrows
-96. Eastern Black Silk
-97. Ahm Lu Cloth
-98. Board-Game Tactics
-99. Spirit Board Game
-100. Ebony Game Board
-101. Exquisite Ring
-102. Red-Rose Bouquet
-103. Gaudy Bangle
-104. Blue-Rose Bouquet
-105. Red Hair Clip
-106. Eastern Earrings
-107. Arrowhead Gem
-108. Pack of Pastels
-109. Pegasus Panorama
-110. Flower Painting
-111. Portrait of Yu Phas
+12. Honey Pastries
+13. Coffee Pastries
+14. Saraminian Sweets
+15. Box of Treats
+16. Candy Crystals
+17. Garum
+18. Smooth Garum
+19. Concentrated Garum
+20. Alecto Garum
+21. Niiza Garum
+22. Legendary Garum
+23. Rancid Garum
+24. Young Ghosh
+25. Mature Ghosh
+26. Sun Ghosh
+27. Energizing Ghosh
+28. Rustic Ghosh
+29. Jade Ghosh
+30. Secret Ghosh
+31. Southern Ghosh
+32. Volcano Ghosh
+33. Special “Medicine”
+34. Crimson Ghosh
+35. Young Shosh
+36. Mature Shosh
+37. Light Shosh
+38. Blue Shosh
+39. Aromatic Shosh
+40. Common Coffee
+41. Select Coffee
+42. Pickled Bulbs
+43. Southern Coffee
+44. Orgus Coffee
+45. Solomon Coffee
+46. Pickled Vegetables
+47. Brined Fish Guts
+48. Potted Vegetables
+49. Meaty Delicacy
+50. Huge Fish Eyeball
+51. Odd Vegetable Seeds
+52. Outdoor Cooking Set
+53. Strong Seasonings
+54. Home-Recipe Book
+55. Pastry Cookbook
+56. Rare Spices
+57. Herbal Recipe Guide
+58. Village Recipes
+59. Morfis Tea
+60. Fodlan Tea
+61. Eastern Tea Leaves
+62. Kitten Figurine
+63. Magic-Trick Set
+64. Protection Figurine
+65. Flexible Fishing Rod
+66. Desert Curios
+67. Bow Repair Kit
+68. Sharp Fishhook
+69. Sturdy Rucksack
+70. Ruin Relics
+71. Divination Bagua
+72. Mane Ornament
+73. Dagda Beard Grass
+74. Crimson Bull Figure
+75. Jade Panther Figure
+76. The Works of Dante
+77. Horse-Grooming Kit
+78. The Knight’s Suitors
+79. Trader’s Handbook
+80. Thick Foreign Tome
+81. Tales of the Arena
+82. Poems of the Greats
+83. Wing Fletching
+84. School Scandal
+85. Tome from Away
+86. Strategy Manuscript
+87. Tales of Adventure
+88. Sharp Dagger
+89. Crafting Knives
+90. Dual Fish Knives
+91. Rugged Blade
+92. Ceremonial Spear
+93. Training Weights
+94. Training Pillar
+95. Training Bracelet
+96. Antique Medal
+97. Imitation Medal
+98. Joint-Relief Gloves
+99. History of a Master
+100. Full Sewing Kit
+101. Skin Balm
+102. Decorative Arrows
+103. Eastern Black Silk
+104. Ahm Lu Cloth
+105. Board-Game Tactics
+106. Spirit Board Game
+107. Ebony Game Board
+108. Exquisite Ring
+109. Red-Rose Bouquet
+110. Gaudy Bangle
+111. Blue-Rose Bouquet
+112. Red Hair Clip
+113. Eastern Earrings
+114. Arrowhead Gem
+115. Pack of Pastels
+116. Shield Portrait
+117. Pegasus Panorama
+118. Flower Painting
+119. Portrait of Yu Phas
 
 ## Unknown positions
 
@@ -130,12 +138,9 @@ These names have appeared in the working inventory or preference data but have n
 - Eastern Board Game
 - Eastern Love Story
 - Everyday Scenes
-- Legendary Garum
 - Meal Voucher
 - Morfis Almanac
 - Rare Southern Seeds
-- Ruin Relics
-- Solomon Coffee
 - Vihuela-Care Tools
 
 ## Discrepancies and limits
@@ -153,8 +158,9 @@ These names have appeared in the working inventory or preference data but have n
 - **New user-supplied sequences:** Honey Milk → Jamel Milk → Weak Cervi → Strong Cervi → Simple Pastries → Mellow Pastries → Fragrant Pastries → Honey Pastries → Coffee Pastries → Saraminian Sweets → Garum → Smooth Garum → Concentrated Garum → Alecto Garum → Sun Ghosh → Jade Ghosh → Southern Ghosh → Crimson Ghosh → Common Coffee → Select Coffee; Southern Coffee → Potted Vegetables → Rare Spices → Fódlan Tea → Eastern Tea Leaves → Magic-Trick Set → Sharp Fishhook → Dagda Beard Grass → Eastern Black Silk → Spirit Board Game → Eastern Earrings. These sequences add relative-order constraints; intervening gifts may occur between named items.
 - **New user-supplied sequences:** Pickled Vegetables → Brined Fish Guts → Home-Recipe Book; Flexible Fishing Rod → Desert Curios → Mane Ornament; Pack of Pastels → Shield Portrait → Portrait of Yu Phas. These sequences add relative-order constraints; intervening gifts may occur between named items.
 - **New user-supplied sequences:** Skin Balm → Decorative Arrows → Eastern Black Silk → Ahm Lu Cloth → Board-Game Tactics; Sturdy Rucksack → Divination Bagua → Dagda Beard Grass; Flower Painting → Portrait of Yu Phas. “Decorative arrow” is normalized to the catalog name Decorative Arrows, and “Dagda beard” to Dagda Beard Grass. The user identified Portrait of Yu Phas as the end of the gift list, so it is placed last; its status as the final item may not be certain.
-- **Linearization choices:** The exact relative slots of Strong Cervi vs Pure-White Cervi/Simple Pastries; Box of Treats vs Coffee Pastries/Saraminian Sweets; and Crimson Ghosh vs Special “Medicine” are not established. The numbered list picks one usable sequence where the evidence leaves these open.
-- **Repeated rows:** Repeated names at screenshot boundaries are continuity overlaps, not extra items. Across the screenshots, Jade Ghosh, Select Coffee, Dagda Beard Grass, Crimson Bull Figure, and Young Ghosh are each counted once. After Crimson Ghosh, the screenshot shows Young Shosh.
+- **New user-supplied sequence:** Honey Milk → Jamel Milk → Weak Cervi → Strong Cervi → Mature Dried Cervi → Ginji Cervi → Simple Pastries → Mellow Pastries → Fragrant Pastries → Honey Pastries → Coffee Pastries → Saraminian Sweets → Candy Crystals → Garum → Smooth Garum → Concentrated Garum → Alecto Garum → Niiza Garum → Legendary Garum → Rancid Garum → Young Ghosh → Mature Ghosh → Sun Ghosh → Energizing Ghosh → Jade Ghosh → Secret Ghosh → Southern Ghosh → Volcano Ghosh → Special “Medicine” → Crimson Ghosh → Young Shosh → Mature Shosh → Light Shosh → Blue Shosh → Aromatic Shosh → Common Coffee → Select Coffee → Southern Coffee → Orgus Coffee → Solomon Coffee → Pickled Vegetables → Meaty Delicacy → Huge Fish Eyeball → Odd Vegetable Seeds → Outdoor Cooking Set → Home-Recipe Book → Rare Spices → Morfis Tea → Fódlan Tea → Eastern Tea Leaves → Magic-Trick Set → Protection Figurine → Flexible Fishing Rod → Sharp Fishhook → Sturdy Rucksack → Ruin Relics → The Works of Dante → Trader’s Handbook → Thick Foreign Tome → School Scandal → Sharp Dagger → Antique Medal → Joint-Relief Gloves → Full Sewing Kit → Decorative Arrows → Eastern Black Silk → Ahm Lu Cloth → Board-Game Tactics → Spirit Board Game → Ebony Game Board → Exquisite Ring → Gaudy Bangle → Blue-Rose Bouquet → Red Hair Clip → Eastern Earrings → Portrait of Yu Phas. This sequence establishes that Special “Medicine” precedes Crimson Ghosh and places Legendary Garum, Solomon Coffee, and Ruin Relics. Repeated boundary rows (Coffee Pastries, Rancid Garum, Crimson Ghosh, Solomon Coffee, Eastern Tea Leaves, School Scandal, and Ebony Game Board) are continuity overlaps counted once; names are normalized to the catalog spellings Special “Medicine”, Fodlan Tea, and Trader’s Handbook.
+- **Linearization choices:** The exact relative slots of Strong Cervi vs Pure-White Cervi/Simple Pastries and Box of Treats vs Coffee Pastries/Saraminian Sweets are not established. The numbered list picks one usable sequence where the evidence leaves these open.
+- **Repeated rows:** Repeated names at screenshot boundaries are continuity overlaps, not extra items. Across the screenshots, Jade Ghosh, Select Coffee, Dagda Beard Grass, Crimson Bull Figure, Young Ghosh, Coffee Pastries, Rancid Garum, Crimson Ghosh, Solomon Coffee, Eastern Tea Leaves, School Scandal, and Ebony Game Board are each counted once. After Crimson Ghosh, the screenshots show Young Shosh.
 - **Remaining gaps:** These observations are partial and do not establish the complete catalog order. Items remaining in the unknown list have not been placed by any supplied sequence or screenshot.
 
 ## Earlier order sequence (Oct 3)
