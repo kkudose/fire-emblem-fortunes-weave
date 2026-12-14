@@ -141,6 +141,18 @@ def consolidate():
                 lower_tier_overrides += 1
                 conflict = True
                 note = "Lower tier selected by agreement of multiple independent sources."
+            elif (
+                len(positive_sources) == 1
+                and sum(len(sources) for sources in lower_votes.values()) == 1
+            ):
+                # A one-to-one positive/lower disagreement resolves to the
+                # lower tier, which remains unverified without corroboration.
+                tier = next(iter(lower_votes))
+                selected_sources = set(lower_votes[tier])
+                verified = False
+                lower_tier_overrides += 1
+                conflict = True
+                note = "Lower tier selected in a one-to-one positive/lower conflict."
             elif positive_sources:
                 tier = next(iter(positive_sources.values()))
                 selected_sources = set(positive_sources)

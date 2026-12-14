@@ -48,18 +48,8 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common/Uncommon"
       },
       {
-        "name": "Poems of the Greats",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Portrait of Yu Phas",
         "rarity": "Common"
-      },
-      {
-        "name": "Rare Southern Seeds",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Red Hair Clip",
@@ -234,11 +224,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "The Knight’s Suitors",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Tome from Away",
         "rarity": "Common",
         "unverified": true
@@ -291,11 +276,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Odd Vegetable Seeds",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Portrait of Yu Phas",
         "rarity": "Common"
       },
@@ -304,18 +284,8 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Rare Southern Seeds",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Rugged Blade",
         "rarity": "Common/Uncommon"
-      },
-      {
-        "name": "Shield Portrait",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Strategy Manuscript",
@@ -399,21 +369,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Tales of the Arena",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
-        "name": "The Knight’s Suitors",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
-        "name": "The Works of Dante",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Thick Foreign Tome",
         "rarity": "Common"
       },
@@ -422,38 +377,13 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Trader’s Handbook",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Training Bracelet",
         "rarity": "Common"
-      },
-      {
-        "name": "Training Pillar",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Training Weights",
-        "rarity": "Common",
-        "unverified": true
       }
     ]
   },
   "Aswan": {
     "loved": [
-      {
-        "name": "Blue-Rose Bouquet",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Decorative Arrows",
-        "rarity": "Common",
-        "unverified": true
-      },
       {
         "name": "Eastern Love Story",
         "rarity": "Common",
@@ -473,11 +403,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common/Uncommon"
       },
       {
-        "name": "Pegasus Panorama",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Poems of the Greats",
         "rarity": "Common",
         "unverified": true
@@ -487,18 +412,8 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Rancid Garum",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "School Scandal",
         "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
-        "name": "Shield Portrait",
-        "rarity": "Common",
         "unverified": true
       },
       {
@@ -526,17 +441,7 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common/Uncommon"
       },
       {
-        "name": "Black Tail Feathers",
-        "rarity": "Unknown",
-        "unverified": true
-      },
-      {
         "name": "Board-Game Tactics",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
-        "name": "Bow Repair Kit",
         "rarity": "Common/Uncommon",
         "unverified": true
       },
@@ -559,11 +464,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       },
       {
         "name": "Crafting Knives",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Crimson Bull Figure",
         "rarity": "Common",
         "unverified": true
       },
@@ -595,11 +495,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Full Sewing Kit",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Herbal Recipe Guide",
         "rarity": "Common"
       },
@@ -608,27 +503,12 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Jade Panther Figure",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
-        "name": "Joint-Relief Gloves",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Magic-Trick Set",
         "rarity": "Common"
       },
       {
         "name": "Morfis Almanac",
         "rarity": "Common"
-      },
-      {
-        "name": "Orgus Coffee",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Pack of Pastels",
@@ -655,22 +535,12 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "unverified": true
       },
       {
-        "name": "Skin Balm",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Solomon Coffee",
         "rarity": "Common"
       },
       {
         "name": "Southern Coffee",
         "rarity": "Common"
-      },
-      {
-        "name": "Spirit Board Game",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Tales of the Arena",
@@ -699,11 +569,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Village Recipes",
         "rarity": "Common"
-      },
-      {
-        "name": "Wing Fletching",
-        "rarity": "Common",
-        "unverified": true
       }
     ]
   },
@@ -768,11 +633,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common/Uncommon"
       },
       {
-        "name": "Black Tail Feathers",
-        "rarity": "Unknown",
-        "unverified": true
-      },
-      {
         "name": "Board-Game Tactics",
         "rarity": "Common/Uncommon"
       },
@@ -796,11 +656,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Common Coffee",
         "rarity": "Common"
-      },
-      {
-        "name": "Crimson Bull Figure",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Crimson Ghosh",
@@ -917,11 +772,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common/Uncommon"
       },
       {
-        "name": "Pegasus Panorama",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Portrait of Yu Phas",
         "rarity": "Common"
       },
@@ -976,11 +826,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "unverified": true
       },
       {
-        "name": "Crimson Bull Figure",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Crimson Ghosh",
         "rarity": "Common/Uncommon",
         "unverified": true
@@ -1019,18 +864,8 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Jade Panther Figure",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Kitten Figurine",
         "rarity": "Common"
-      },
-      {
-        "name": "Mane Ornament",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Morfis Almanac",
@@ -1087,16 +922,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Training Pillar",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Training Weights",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Village Recipes",
         "rarity": "Common",
         "unverified": true
@@ -1111,11 +936,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       },
       {
         "name": "Eastern Love Story",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Ebony Game Board",
         "rarity": "Common",
         "unverified": true
       },
@@ -1143,11 +963,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Portrait of Yu Phas",
         "rarity": "Common"
-      },
-      {
-        "name": "Rancid Garum",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "School Scandal",
@@ -1197,11 +1012,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Board-Game Tactics",
         "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
-        "name": "Brined Fish Guts",
-        "rarity": "Common",
         "unverified": true
       },
       {
@@ -1260,22 +1070,12 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Gaudy Bangle",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Herbal Recipe Guide",
         "rarity": "Common"
       },
       {
         "name": "Home-Recipe Book",
         "rarity": "Common"
-      },
-      {
-        "name": "Huge Fish Eyeball",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Jade Ghosh",
@@ -1313,11 +1113,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Outdoor Cooking Set",
         "rarity": "Common"
-      },
-      {
-        "name": "Pack of Pastels",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Pastry Cookbook",
@@ -1359,11 +1154,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Southern Ghosh",
         "rarity": "Common"
-      },
-      {
-        "name": "Spirit Board Game",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Strategy Manuscript",
@@ -1485,11 +1275,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common/Uncommon"
       },
       {
-        "name": "Antique Medal",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Aromatic Shosh",
         "rarity": "Common"
       },
@@ -1502,22 +1287,12 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Brined Fish Guts",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Candy Crystals",
         "rarity": "Common"
       },
       {
         "name": "Concentrated Garum",
         "rarity": "Common"
-      },
-      {
-        "name": "Crafting Knives",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Dagda Beard Grass",
@@ -1566,11 +1341,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Horse-Grooming Kit",
         "rarity": "Common"
-      },
-      {
-        "name": "Huge Fish Eyeball",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Jade Ghosh",
@@ -1722,11 +1492,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "unverified": true
       },
       {
-        "name": "Odd Vegetable Seeds",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Pegasus Panorama",
         "rarity": "Common/Uncommon"
       },
@@ -1737,11 +1502,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Rancid Garum",
         "rarity": "Common"
-      },
-      {
-        "name": "Rare Southern Seeds",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Tales of Adventure",
@@ -1826,17 +1586,7 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Meaty Delicacy",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Morfis Almanac",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Potted Vegetables",
         "rarity": "Common",
         "unverified": true
       },
@@ -1847,11 +1597,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       },
       {
         "name": "Rugged Blade",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
-        "name": "Sharp Dagger",
         "rarity": "Common/Uncommon",
         "unverified": true
       },
@@ -1906,11 +1651,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Eastern Love Story",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Ebony Game Board",
         "rarity": "Common"
       },
@@ -1940,11 +1680,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Rare Southern Seeds",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Red Hair Clip",
         "rarity": "Common/Uncommon"
       },
@@ -1958,11 +1693,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       }
     ],
     "reallyLiked": [
-      {
-        "name": "Antique Medal",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
       {
         "name": "Black Tail Feathers",
         "rarity": "Unknown",
@@ -2034,11 +1764,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Imitation Medal",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Jade Panther Figure",
         "rarity": "Common/Uncommon"
       },
@@ -2085,11 +1810,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common/Uncommon"
       },
       {
-        "name": "Shield Portrait",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Skin Balm",
         "rarity": "Common"
       },
@@ -2100,11 +1820,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Spirit Board Game",
         "rarity": "Common"
-      },
-      {
-        "name": "The Knight’s Suitors",
-        "rarity": "Common/Uncommon",
-        "unverified": true
       },
       {
         "name": "Tome from Away",
@@ -2193,11 +1908,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "unverified": true
       },
       {
-        "name": "Antique Medal",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Arrowhead Gem",
         "rarity": "Common/Uncommon",
         "unverified": true
@@ -2209,11 +1919,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Candy Crystals",
         "rarity": "Common"
-      },
-      {
-        "name": "Coffee Pastries",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Common Coffee",
@@ -2262,32 +1967,12 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Huge Fish Eyeball",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Joint-Relief Gloves",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Mane Ornament",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Mature Ghosh",
         "rarity": "Common"
       },
       {
         "name": "Morfis Almanac",
         "rarity": "Common"
-      },
-      {
-        "name": "Orgus Coffee",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Pastry Cookbook",
@@ -2310,11 +1995,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Solomon Coffee",
         "rarity": "Common"
-      },
-      {
-        "name": "Southern Coffee",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Spirit Board Game",
@@ -2349,23 +2029,8 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Training Pillar",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Training Weights",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Village Recipes",
         "rarity": "Common"
-      },
-      {
-        "name": "Wing Fletching",
-        "rarity": "Common",
-        "unverified": true
       }
     ]
   },
@@ -2436,11 +2101,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common/Uncommon"
       },
       {
-        "name": "Black Tail Feathers",
-        "rarity": "Unknown",
-        "unverified": true
-      },
-      {
         "name": "Blue Shosh",
         "rarity": "Common"
       },
@@ -2451,11 +2111,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Bow Repair Kit",
         "rarity": "Common/Uncommon"
-      },
-      {
-        "name": "Brined Fish Guts",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Candy Crystals",
@@ -2472,11 +2127,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Common Coffee",
         "rarity": "Common"
-      },
-      {
-        "name": "Crafting Knives",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Dagda Beard Grass",
@@ -2538,11 +2188,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Jade Ghosh",
         "rarity": "Common"
-      },
-      {
-        "name": "Jade Panther Figure",
-        "rarity": "Common/Uncommon",
-        "unverified": true
       },
       {
         "name": "Joint-Relief Gloves",
@@ -2674,11 +2319,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Training Bracelet",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Training Pillar",
         "rarity": "Common"
       },
@@ -2689,11 +2329,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Village Recipes",
         "rarity": "Common"
-      },
-      {
-        "name": "Wing Fletching",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Young Ghosh",
@@ -2733,11 +2368,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Rancid Garum",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Rare Southern Seeds",
         "rarity": "Common"
       },
@@ -2750,11 +2380,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common/Uncommon"
       },
       {
-        "name": "Shield Portrait",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Tales of Adventure",
         "rarity": "Common"
       },
@@ -2765,22 +2390,12 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
     ],
     "reallyLiked": [
       {
-        "name": "Ahm Lu Cloth",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Antique Medal",
         "rarity": "Common/Uncommon"
       },
       {
         "name": "Arrowhead Gem",
         "rarity": "Common/Uncommon"
-      },
-      {
-        "name": "Black Tail Feathers",
-        "rarity": "Unknown",
-        "unverified": true
       },
       {
         "name": "Board-Game Tactics",
@@ -2906,16 +2521,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Morfis Tea",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Pack of Pastels",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Pastry Cookbook",
         "rarity": "Common"
       },
@@ -2973,11 +2578,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Sturdy Rucksack",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Tales of the Arena",
         "rarity": "Common/Uncommon"
       },
@@ -2998,11 +2598,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Training Bracelet",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Training Pillar",
         "rarity": "Common"
       },
@@ -3017,11 +2612,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Weak Cervi",
         "rarity": "Common"
-      },
-      {
-        "name": "Wing Fletching",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Yarc Milk",
@@ -3290,22 +2880,12 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common/Uncommon"
       },
       {
-        "name": "Black Tail Feathers",
-        "rarity": "Unknown",
-        "unverified": true
-      },
-      {
         "name": "Bow Repair Kit",
         "rarity": "Common/Uncommon"
       },
       {
         "name": "Candy Crystals",
         "rarity": "Common"
-      },
-      {
-        "name": "Crafting Knives",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Crimson Ghosh",
@@ -3352,21 +2932,11 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "School Scandal",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Sharp Dagger",
         "rarity": "Common/Uncommon"
       },
       {
         "name": "Solomon Coffee",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Spirit Board Game",
         "rarity": "Common",
         "unverified": true
       },
@@ -3428,11 +2998,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common/Uncommon"
       },
       {
-        "name": "Shield Portrait",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Strategy Manuscript",
         "rarity": "Common"
       },
@@ -3444,11 +3009,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
     "reallyLiked": [
       {
         "name": "Ahm Lu Cloth",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
-        "name": "Antique Medal",
         "rarity": "Common/Uncommon",
         "unverified": true
       },
@@ -3471,11 +3031,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Ceremonial Spear",
         "rarity": "Common/Uncommon"
-      },
-      {
-        "name": "Coffee Pastries",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Crimson Bull Figure",
@@ -3561,11 +3116,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Saraminian Sweets",
         "rarity": "Common"
-      },
-      {
-        "name": "Sharp Dagger",
-        "rarity": "Common/Uncommon",
-        "unverified": true
       },
       {
         "name": "Simple Pastries",
@@ -3708,11 +3258,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Eastern Love Story",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Flower Painting",
         "rarity": "Common"
       },
@@ -3723,11 +3268,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Legendary Garum",
         "rarity": "Common/Uncommon"
-      },
-      {
-        "name": "Odd Vegetable Seeds",
-        "rarity": "Common/Uncommon",
-        "unverified": true
       },
       {
         "name": "Pegasus Panorama",
@@ -3742,11 +3282,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Rancid Garum",
         "rarity": "Common"
-      },
-      {
-        "name": "Rare Southern Seeds",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Tales of Adventure",
@@ -3795,11 +3330,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Concentrated Garum",
         "rarity": "Common"
-      },
-      {
-        "name": "Crafting Knives",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Crimson Bull Figure",
@@ -3961,11 +3491,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "The Knight’s Suitors",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Tome from Away",
         "rarity": "Common"
       },
@@ -3980,11 +3505,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Village Recipes",
         "rarity": "Common"
-      },
-      {
-        "name": "Weak Cervi",
-        "rarity": "Common",
-        "unverified": true
       }
     ]
   },
@@ -4049,11 +3569,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       }
     ],
     "reallyLiked": [
-      {
-        "name": "Ahm Lu Cloth",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
       {
         "name": "Aromatic Shosh",
         "rarity": "Common"
@@ -4213,23 +3728,8 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common/Uncommon"
       },
       {
-        "name": "Decorative Arrows",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Eastern Earrings",
         "rarity": "Common"
-      },
-      {
-        "name": "Eastern Love Story",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Ebony Game Board",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Flower Painting",
@@ -4246,11 +3746,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Morfis Almanac",
         "rarity": "Common"
-      },
-      {
-        "name": "Poems of the Greats",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Portrait of Yu Phas",
@@ -4293,11 +3788,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Bow Repair Kit",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Ceremonial Spear",
         "rarity": "Common/Uncommon",
         "unverified": true
@@ -4305,11 +3795,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Common Coffee",
         "rarity": "Common"
-      },
-      {
-        "name": "Crimson Bull Figure",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Crimson Ghosh",
@@ -4336,11 +3821,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Fodlan Tea",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Full Sewing Kit",
         "rarity": "Common"
       },
@@ -4349,27 +3829,12 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Jade Panther Figure",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Joint-Relief Gloves",
         "rarity": "Common"
       },
       {
-        "name": "Morfis Tea",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Orgus Coffee",
         "rarity": "Common"
-      },
-      {
-        "name": "Pickled Bulbs",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Rare Spices",
@@ -4400,16 +3865,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Strong Seasonings",
         "rarity": "Common"
-      },
-      {
-        "name": "The Knight’s Suitors",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
-        "name": "The Works of Dante",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Tome from Away",
@@ -4558,11 +4013,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Energizing Ghosh",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Everyday Scenes",
         "rarity": "Common"
       },
@@ -4577,16 +4027,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Horse-Grooming Kit",
         "rarity": "Common"
-      },
-      {
-        "name": "Huge Fish Eyeball",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Jade Ghosh",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Jade Panther Figure",
@@ -4606,16 +4046,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Meaty Delicacy",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
-        "name": "Morfis Tea",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Orgus Coffee",
         "rarity": "Common"
       },
@@ -4632,21 +4062,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Rare Spices",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Rustic Ghosh",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Secret Ghosh",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Select Coffee",
         "rarity": "Common"
       },
@@ -4659,27 +4074,12 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Southern Ghosh",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Spirit Board Game",
         "rarity": "Common"
       },
       {
-        "name": "Strong Seasonings",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Sturdy Rucksack",
         "rarity": "Common"
-      },
-      {
-        "name": "Sun Ghosh",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Tales of the Arena",
@@ -4702,11 +4102,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Training Bracelet",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Training Pillar",
         "rarity": "Common"
       },
@@ -4719,11 +4114,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Volcano Ghosh",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Wing Fletching",
         "rarity": "Common"
       }
@@ -4734,11 +4124,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Crimson Ghosh",
         "rarity": "Common/Uncommon"
-      },
-      {
-        "name": "Ebony Game Board",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "History of a Master",
@@ -4762,11 +4147,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Shield Portrait",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Special “Medicine”",
         "rarity": "Common"
       },
@@ -4786,11 +4166,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "unverified": true
       },
       {
-        "name": "Antique Medal",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Aromatic Shosh",
         "rarity": "Common"
       },
@@ -4806,16 +4181,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Blue-Rose Bouquet",
         "rarity": "Common"
-      },
-      {
-        "name": "Board-Game Tactics",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
-        "name": "Brined Fish Guts",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Candy Crystals",
@@ -4844,11 +4209,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       },
       {
         "name": "Flower Painting",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Huge Fish Eyeball",
         "rarity": "Common",
         "unverified": true
       },
@@ -4898,21 +4258,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Sharp Dagger",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
-        "name": "Simple Pastries",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Skin Balm",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Solomon Coffee",
         "rarity": "Common",
         "unverified": true
@@ -4920,11 +4265,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Southern Ghosh",
         "rarity": "Common"
-      },
-      {
-        "name": "Spirit Board Game",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Strategy Manuscript",
@@ -4937,11 +4277,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Sun Ghosh",
         "rarity": "Common"
-      },
-      {
-        "name": "Tales of the Arena",
-        "rarity": "Common/Uncommon",
-        "unverified": true
       },
       {
         "name": "Tome from Away",
@@ -5073,11 +4408,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Common Coffee",
         "rarity": "Common"
-      },
-      {
-        "name": "Crafting Knives",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Eastern Black Silk",
@@ -5317,22 +4647,12 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Crimson Bull Figure",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Crimson Ghosh",
         "rarity": "Common/Uncommon"
       },
       {
         "name": "Dagda Beard Grass",
         "rarity": "Common"
-      },
-      {
-        "name": "Divination Bagua",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Eastern Black Silk",
@@ -5508,11 +4828,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "The Knight’s Suitors",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Tome from Away",
         "rarity": "Common",
         "unverified": true
@@ -5543,16 +4858,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "unverified": true
       },
       {
-        "name": "Eastern Earrings",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Fodlan Tea",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "History of a Master",
         "rarity": "Common"
       },
@@ -5561,27 +4866,12 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common/Uncommon"
       },
       {
-        "name": "Morfis Tea",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Poems of the Greats",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Portrait of Yu Phas",
         "rarity": "Common"
       },
       {
         "name": "Rancid Garum",
         "rarity": "Common"
-      },
-      {
-        "name": "Red Hair Clip",
-        "rarity": "Common/Uncommon",
-        "unverified": true
       },
       {
         "name": "Tales of Adventure",
@@ -5667,11 +4957,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Mature Dried Cervi",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Mellow Pastries",
         "rarity": "Common"
       },
@@ -5681,22 +4966,7 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "unverified": true
       },
       {
-        "name": "Orgus Coffee",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Pack of Pastels",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Pastry Cookbook",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Protection Figurine",
         "rarity": "Common",
         "unverified": true
       },
@@ -5734,16 +5004,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Tales of the Arena",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
-        "name": "The Knight’s Suitors",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Tome from Away",
         "rarity": "Common",
         "unverified": true
@@ -5751,11 +5011,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Weak Cervi",
         "rarity": "Common"
-      },
-      {
-        "name": "Yarc Milk",
-        "rarity": "Common",
-        "unverified": true
       }
     ]
   },
@@ -5766,18 +5021,8 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common/Uncommon"
       },
       {
-        "name": "Blue-Rose Bouquet",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Decorative Arrows",
         "rarity": "Common"
-      },
-      {
-        "name": "Dual Fish Knives",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Eastern Love Story",
@@ -5793,18 +5038,8 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common/Uncommon"
       },
       {
-        "name": "Poems of the Greats",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Portrait of Yu Phas",
         "rarity": "Common"
-      },
-      {
-        "name": "Rancid Garum",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Shield Portrait",
@@ -5822,16 +5057,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "unverified": true
       },
       {
-        "name": "Antique Medal",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
-        "name": "Black Tail Feathers",
-        "rarity": "Unknown",
-        "unverified": true
-      },
-      {
         "name": "Bow Repair Kit",
         "rarity": "Common/Uncommon"
       },
@@ -5842,11 +5067,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Ceremonial Spear",
         "rarity": "Common/Uncommon"
-      },
-      {
-        "name": "Crafting Knives",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Crimson Ghosh",
@@ -5867,11 +5087,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Flexible Fishing Rod",
         "rarity": "Common"
-      },
-      {
-        "name": "Full Sewing Kit",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Huge Fish Eyeball",
@@ -5895,18 +5110,8 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common/Uncommon"
       },
       {
-        "name": "Sharp Dagger",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Sharp Fishhook",
         "rarity": "Common"
-      },
-      {
-        "name": "Skin Balm",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Solomon Coffee",
@@ -5922,11 +5127,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "The Knight’s Suitors",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Tome from Away",
         "rarity": "Common",
         "unverified": true
@@ -5938,16 +5138,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Training Bracelet",
         "rarity": "Common"
-      },
-      {
-        "name": "Training Pillar",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Training Weights",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Wing Fletching",
@@ -6034,11 +5224,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Arrowhead Gem",
         "rarity": "Common/Uncommon"
-      },
-      {
-        "name": "Black Tail Feathers",
-        "rarity": "Unknown",
-        "unverified": true
       },
       {
         "name": "Board-Game Tactics",
@@ -6186,18 +5371,8 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common/Uncommon"
       },
       {
-        "name": "Odd Vegetable Seeds",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Pegasus Panorama",
         "rarity": "Common/Uncommon"
-      },
-      {
-        "name": "Poems of the Greats",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Portrait of Yu Phas",
@@ -6206,11 +5381,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Rancid Garum",
         "rarity": "Common"
-      },
-      {
-        "name": "Rare Southern Seeds",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Rugged Blade",
@@ -6241,18 +5411,8 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common/Uncommon"
       },
       {
-        "name": "Antique Medal",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Arrowhead Gem",
         "rarity": "Common/Uncommon"
-      },
-      {
-        "name": "Black Tail Feathers",
-        "rarity": "Unknown",
-        "unverified": true
       },
       {
         "name": "Box of Treats",
@@ -6471,21 +5631,11 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Yarc Milk",
         "rarity": "Common"
-      },
-      {
-        "name": "Young Ghosh",
-        "rarity": "Common",
-        "unverified": true
       }
     ]
   },
   "Jester": {
     "loved": [
-      {
-        "name": "Decorative Arrows",
-        "rarity": "Common",
-        "unverified": true
-      },
       {
         "name": "Eastern Black Silk",
         "rarity": "Common/Uncommon"
@@ -6554,11 +5704,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common/Uncommon"
       },
       {
-        "name": "Bow Repair Kit",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Candy Crystals",
         "rarity": "Common"
       },
@@ -6577,11 +5722,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Concentrated Garum",
         "rarity": "Common"
-      },
-      {
-        "name": "Crafting Knives",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Crimson Ghosh",
@@ -6708,11 +5848,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
   "Kiroc": {
     "loved": [
       {
-        "name": "Blue-Rose Bouquet",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Ceremonial Spear",
         "rarity": "Common/Uncommon",
         "unverified": true
@@ -6729,11 +5864,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Eastern Tea Leaves",
         "rarity": "Common"
-      },
-      {
-        "name": "Ebony Game Board",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "History of a Master",
@@ -6759,11 +5889,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Rancid Garum",
         "rarity": "Common"
-      },
-      {
-        "name": "Red Hair Clip",
-        "rarity": "Common/Uncommon",
-        "unverified": true
       },
       {
         "name": "Rugged Blade",
@@ -6807,18 +5932,8 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common/Uncommon"
       },
       {
-        "name": "Black Tail Feathers",
-        "rarity": "Unknown",
-        "unverified": true
-      },
-      {
         "name": "Blue Shosh",
         "rarity": "Common"
-      },
-      {
-        "name": "Brined Fish Guts",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Candy Crystals",
@@ -6831,16 +5946,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Common Coffee",
         "rarity": "Common"
-      },
-      {
-        "name": "Crafting Knives",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Crimson Bull Figure",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Crimson Ghosh",
@@ -6921,11 +6026,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "unverified": true
       },
       {
-        "name": "Rare Southern Seeds",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Rare Spices",
         "rarity": "Common"
       },
@@ -6954,11 +6054,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Sharp Fishhook",
         "rarity": "Common"
-      },
-      {
-        "name": "Skin Balm",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Southern Coffee",
@@ -7014,11 +6109,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
   "Klapka": {
     "loved": [
       {
-        "name": "Dual Fish Knives",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "History of a Master",
         "rarity": "Common"
       },
@@ -7040,16 +6130,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Shield Portrait",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Special “Medicine”",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Tales of Adventure",
         "rarity": "Common"
       }
@@ -7057,11 +6137,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
     "reallyLiked": [
       {
         "name": "Ahm Lu Cloth",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
-        "name": "Antique Medal",
         "rarity": "Common/Uncommon",
         "unverified": true
       },
@@ -7075,18 +6150,8 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "unverified": true
       },
       {
-        "name": "Black Tail Feathers",
-        "rarity": "Unknown",
-        "unverified": true
-      },
-      {
         "name": "Blue Shosh",
         "rarity": "Common"
-      },
-      {
-        "name": "Brined Fish Guts",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Candy Crystals",
@@ -7103,11 +6168,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Common Coffee",
         "rarity": "Common"
-      },
-      {
-        "name": "Crafting Knives",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Crimson Ghosh",
@@ -7137,23 +6197,8 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "unverified": true
       },
       {
-        "name": "Huge Fish Eyeball",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Imitation Medal",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Jade Ghosh",
         "rarity": "Common"
-      },
-      {
-        "name": "Joint-Relief Gloves",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Light Shosh",
@@ -7180,16 +6225,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Protection Figurine",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Rare Spices",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Rugged Blade",
         "rarity": "Common/Uncommon"
       },
@@ -7204,11 +6239,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Select Coffee",
         "rarity": "Common"
-      },
-      {
-        "name": "Sharp Dagger",
-        "rarity": "Common/Uncommon",
-        "unverified": true
       },
       {
         "name": "Solomon Coffee",
@@ -7227,11 +6257,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Strong Seasonings",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Sun Ghosh",
         "rarity": "Common"
       },
@@ -7240,28 +6265,8 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Training Bracelet",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Training Pillar",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Training Weights",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Volcano Ghosh",
         "rarity": "Common"
-      },
-      {
-        "name": "Wing Fletching",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Young Ghosh",
@@ -7341,11 +6346,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       },
       {
         "name": "Crimson Bull Figure",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Dagda Beard Grass",
         "rarity": "Common",
         "unverified": true
       },
@@ -7464,11 +6464,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Shield Portrait",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Skin Balm",
         "rarity": "Common"
       },
@@ -7537,11 +6532,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Ebony Game Board",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "History of a Master",
         "rarity": "Common"
       },
@@ -7556,11 +6546,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Portrait of Yu Phas",
         "rarity": "Common"
-      },
-      {
-        "name": "Rancid Garum",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Red Hair Clip",
@@ -7620,11 +6605,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Ceremonial Spear",
         "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
-        "name": "Crimson Bull Figure",
-        "rarity": "Common",
         "unverified": true
       },
       {
@@ -7810,11 +6790,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "unverified": true
       },
       {
-        "name": "Antique Medal",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Arrowhead Gem",
         "rarity": "Common/Uncommon"
       },
@@ -7978,16 +6953,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Rancid Garum",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Rare Southern Seeds",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Red Hair Clip",
         "rarity": "Common/Uncommon"
       },
@@ -8009,11 +6974,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       }
     ],
     "reallyLiked": [
-      {
-        "name": "Aromatic Shosh",
-        "rarity": "Common",
-        "unverified": true
-      },
       {
         "name": "Black Tail Feathers",
         "rarity": "Unknown"
@@ -8045,11 +7005,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Crimson Ghosh",
         "rarity": "Common/Uncommon"
-      },
-      {
-        "name": "Dagda Beard Grass",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Eastern Black Silk",
@@ -8092,11 +7047,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common/Uncommon"
       },
       {
-        "name": "Kitten Figurine",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Magic-Trick Set",
         "rarity": "Common"
       },
@@ -8134,11 +7084,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "unverified": true
       },
       {
-        "name": "Secret Ghosh",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Select Coffee",
         "rarity": "Common"
       },
@@ -8166,11 +7111,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Sturdy Rucksack",
         "rarity": "Common"
-      },
-      {
-        "name": "Sun Ghosh",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Tales of the Arena",
@@ -8210,11 +7150,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "unverified": true
       },
       {
-        "name": "Blue-Rose Bouquet",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Ceremonial Spear",
         "rarity": "Common/Uncommon"
       },
@@ -8249,16 +7184,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Rancid Garum",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Rare Southern Seeds",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Rugged Blade",
         "rarity": "Common/Uncommon",
         "unverified": true
@@ -8282,11 +7207,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Antique Medal",
         "rarity": "Common/Uncommon"
-      },
-      {
-        "name": "Black Tail Feathers",
-        "rarity": "Unknown",
-        "unverified": true
       },
       {
         "name": "Candy Crystals",
@@ -8320,21 +7240,11 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Gaudy Bangle",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Horse-Grooming Kit",
         "rarity": "Common"
       },
       {
         "name": "Huge Fish Eyeball",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Imitation Medal",
         "rarity": "Common",
         "unverified": true
       },
@@ -8379,11 +7289,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Strategy Manuscript",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Tome from Away",
         "rarity": "Common",
         "unverified": true
@@ -8411,23 +7316,8 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common/Uncommon"
       },
       {
-        "name": "Decorative Arrows",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Eastern Earrings",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Eastern Tea Leaves",
         "rarity": "Common"
-      },
-      {
-        "name": "Ebony Game Board",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "History of a Master",
@@ -8449,11 +7339,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Rancid Garum",
         "rarity": "Common"
-      },
-      {
-        "name": "Red Hair Clip",
-        "rarity": "Common/Uncommon",
-        "unverified": true
       },
       {
         "name": "Rugged Blade",
@@ -8483,11 +7368,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
     ],
     "reallyLiked": [
       {
-        "name": "Ahm Lu Cloth",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Antique Medal",
         "rarity": "Common/Uncommon"
       },
@@ -8498,11 +7378,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Arrowhead Gem",
         "rarity": "Common/Uncommon"
-      },
-      {
-        "name": "Black Tail Feathers",
-        "rarity": "Unknown",
-        "unverified": true
       },
       {
         "name": "Blue Shosh",
@@ -8518,18 +7393,8 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "unverified": true
       },
       {
-        "name": "Brined Fish Guts",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Candy Crystals",
         "rarity": "Common"
-      },
-      {
-        "name": "Crafting Knives",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Crimson Bull Figure",
@@ -8556,11 +7421,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Exquisite Ring",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Flower Painting",
         "rarity": "Common",
         "unverified": true
@@ -8568,11 +7428,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Gaudy Bangle",
         "rarity": "Common"
-      },
-      {
-        "name": "Huge Fish Eyeball",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Imitation Medal",
@@ -8721,18 +7576,8 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
     ],
     "reallyLiked": [
       {
-        "name": "Ahm Lu Cloth",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Alecto Garum",
         "rarity": "Common/Uncommon"
-      },
-      {
-        "name": "Antique Medal",
-        "rarity": "Common/Uncommon",
-        "unverified": true
       },
       {
         "name": "Aromatic Shosh",
@@ -8960,11 +7805,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Dual Fish Knives",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Eastern Love Story",
         "rarity": "Common"
       },
@@ -8994,16 +7834,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common/Uncommon"
       },
       {
-        "name": "Pegasus Panorama",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
-        "name": "Rare Southern Seeds",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Shield Portrait",
         "rarity": "Common",
         "unverified": true
@@ -9021,11 +7851,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Ahm Lu Cloth",
         "rarity": "Common/Uncommon"
-      },
-      {
-        "name": "Alecto Garum",
-        "rarity": "Common/Uncommon",
-        "unverified": true
       },
       {
         "name": "Arrowhead Gem",
@@ -9056,11 +7881,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Common Coffee",
         "rarity": "Common"
-      },
-      {
-        "name": "Concentrated Garum",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Eastern Black Silk",
@@ -9132,11 +7952,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Niiza Garum",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Orgus Coffee",
         "rarity": "Common"
       },
@@ -9202,11 +8017,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Smooth Garum",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Southern Coffee",
         "rarity": "Common"
       },
@@ -9249,17 +8059,7 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common/Uncommon"
       },
       {
-        "name": "Decorative Arrows",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Dual Fish Knives",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Ebony Game Board",
         "rarity": "Common",
         "unverified": true
       },
@@ -9274,11 +8074,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Meal Voucher",
         "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Pegasus Panorama",
-        "rarity": "Common/Uncommon",
         "unverified": true
       },
       {
@@ -9324,11 +8119,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "unverified": true
       },
       {
-        "name": "Antique Medal",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Aromatic Shosh",
         "rarity": "Common"
       },
@@ -9337,47 +8127,12 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common/Uncommon"
       },
       {
-        "name": "Black Tail Feathers",
-        "rarity": "Unknown",
-        "unverified": true
-      },
-      {
         "name": "Blue Shosh",
         "rarity": "Common"
       },
       {
-        "name": "Board-Game Tactics",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Bow Repair Kit",
         "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
-        "name": "Brined Fish Guts",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Candy Crystals",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Crafting Knives",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Crimson Bull Figure",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Dagda Beard Grass",
-        "rarity": "Common",
         "unverified": true
       },
       {
@@ -9390,26 +8145,11 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Eastern Tea Leaves",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Energizing Ghosh",
         "rarity": "Common"
       },
       {
         "name": "Flower Painting",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Horse-Grooming Kit",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Imitation Medal",
         "rarity": "Common",
         "unverified": true
       },
@@ -9427,11 +8167,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Mane Ornament",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Mature Ghosh",
         "rarity": "Common"
       },
@@ -9445,11 +8180,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       },
       {
         "name": "Morfis Almanac",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Protection Figurine",
         "rarity": "Common",
         "unverified": true
       },
@@ -9476,21 +8206,11 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Spirit Board Game",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Sun Ghosh",
         "rarity": "Common"
       },
       {
         "name": "Tome from Away",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Training Bracelet",
         "rarity": "Common",
         "unverified": true
       },
@@ -9501,11 +8221,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       },
       {
         "name": "Training Weights",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Wing Fletching",
         "rarity": "Common",
         "unverified": true
       },
@@ -9566,11 +8281,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
     ],
     "reallyLiked": [
       {
-        "name": "Ahm Lu Cloth",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Antique Medal",
         "rarity": "Common/Uncommon",
         "unverified": true
@@ -9578,11 +8288,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Arrowhead Gem",
         "rarity": "Common/Uncommon"
-      },
-      {
-        "name": "Black Tail Feathers",
-        "rarity": "Unknown",
-        "unverified": true
       },
       {
         "name": "Bow Repair Kit",
@@ -9610,17 +8315,7 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Ebony Game Board",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Flower Painting",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Herbal Recipe Guide",
         "rarity": "Common",
         "unverified": true
       },
@@ -9724,11 +8419,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Rancid Garum",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Tales of Adventure",
         "rarity": "Common"
       }
@@ -9771,11 +8461,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Morfis Almanac",
         "rarity": "Common"
-      },
-      {
-        "name": "Pegasus Panorama",
-        "rarity": "Common/Uncommon",
-        "unverified": true
       },
       {
         "name": "Rugged Blade",
@@ -9956,11 +8641,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "History of a Master",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Legendary Garum",
         "rarity": "Common/Uncommon"
       },
@@ -10020,11 +8700,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Arrowhead Gem",
         "rarity": "Common/Uncommon"
-      },
-      {
-        "name": "Black Tail Feathers",
-        "rarity": "Unknown",
-        "unverified": true
       },
       {
         "name": "Bow Repair Kit",
@@ -10211,11 +8886,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common/Uncommon"
       },
       {
-        "name": "Shield Portrait",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Tales of Adventure",
         "rarity": "Common"
       }
@@ -10223,11 +8893,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
     "reallyLiked": [
       {
         "name": "Ahm Lu Cloth",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
-        "name": "Antique Medal",
         "rarity": "Common/Uncommon",
         "unverified": true
       },
@@ -10253,26 +8918,11 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "unverified": true
       },
       {
-        "name": "Decorative Arrows",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Eastern Black Silk",
         "rarity": "Common/Uncommon"
       },
       {
         "name": "Eastern Board Game",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Eastern Earrings",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Eastern Love Story",
         "rarity": "Common",
         "unverified": true
       },
@@ -10319,16 +8969,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "School Scandal",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
-        "name": "Sharp Dagger",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Sharp Fishhook",
         "rarity": "Common"
       },
@@ -10346,18 +8986,8 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Tales of the Arena",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "The Knight’s Suitors",
         "rarity": "Common/Uncommon"
-      },
-      {
-        "name": "The Works of Dante",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Tome from Away",
@@ -10441,16 +9071,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Rancid Garum",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Rare Southern Seeds",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Red Hair Clip",
         "rarity": "Common/Uncommon"
       },
@@ -10468,11 +9088,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       }
     ],
     "reallyLiked": [
-      {
-        "name": "Antique Medal",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
       {
         "name": "Black Tail Feathers",
         "rarity": "Unknown"
@@ -10525,22 +9140,12 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Fodlan Tea",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Full Sewing Kit",
         "rarity": "Common"
       },
       {
         "name": "Gaudy Bangle",
         "rarity": "Common"
-      },
-      {
-        "name": "Imitation Medal",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Jade Panther Figure",
@@ -10656,16 +9261,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Rancid Garum",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Rare Southern Seeds",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "School Scandal",
         "rarity": "Common/Uncommon"
       },
@@ -10737,11 +9332,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       },
       {
         "name": "Eastern Board Game",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Eastern Earrings",
         "rarity": "Common",
         "unverified": true
       },
@@ -10824,11 +9414,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Skin Balm",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Smooth Garum",
         "rarity": "Common/Uncommon"
       },
@@ -10869,11 +9454,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
   },
   "Peppe": {
     "loved": [
-      {
-        "name": "Decorative Arrows",
-        "rarity": "Common",
-        "unverified": true
-      },
       {
         "name": "Eastern Board Game",
         "rarity": "Common",
@@ -10970,23 +9550,8 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common/Uncommon"
       },
       {
-        "name": "Black Tail Feathers",
-        "rarity": "Unknown",
-        "unverified": true
-      },
-      {
         "name": "Board-Game Tactics",
         "rarity": "Common/Uncommon"
-      },
-      {
-        "name": "Bow Repair Kit",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
-        "name": "Brined Fish Guts",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Candy Crystals",
@@ -11193,18 +9758,8 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "unverified": true
       },
       {
-        "name": "Poems of the Greats",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Portrait of Yu Phas",
         "rarity": "Common"
-      },
-      {
-        "name": "Rancid Garum",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Rare Southern Seeds",
@@ -11225,11 +9780,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Arrowhead Gem",
         "rarity": "Common/Uncommon"
-      },
-      {
-        "name": "Black Tail Feathers",
-        "rarity": "Unknown",
-        "unverified": true
       },
       {
         "name": "Bow Repair Kit",
@@ -11256,11 +9806,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Dagda Beard Grass",
         "rarity": "Common"
-      },
-      {
-        "name": "Dual Fish Knives",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Eastern Black Silk",
@@ -11364,27 +9909,12 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "School Scandal",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Simple Pastries",
         "rarity": "Common"
       },
       {
         "name": "Strong Cervi",
         "rarity": "Common"
-      },
-      {
-        "name": "Tales of the Arena",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
-        "name": "The Knight’s Suitors",
-        "rarity": "Common/Uncommon",
-        "unverified": true
       },
       {
         "name": "Tome from Away",
@@ -11454,11 +9984,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       }
     ],
     "reallyLiked": [
-      {
-        "name": "Ahm Lu Cloth",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
       {
         "name": "Arrowhead Gem",
         "rarity": "Common/Uncommon",
@@ -11608,11 +10133,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common/Uncommon"
       },
       {
-        "name": "Decorative Arrows",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Dual Fish Knives",
         "rarity": "Common"
       },
@@ -11633,11 +10153,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common/Uncommon"
       },
       {
-        "name": "Odd Vegetable Seeds",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Pegasus Panorama",
         "rarity": "Common/Uncommon"
       },
@@ -11646,23 +10161,8 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Rancid Garum",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Rare Southern Seeds",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Red Hair Clip",
         "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
-        "name": "Shield Portrait",
-        "rarity": "Common",
         "unverified": true
       },
       {
@@ -11717,11 +10217,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Crimson Bull Figure",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Crimson Ghosh",
         "rarity": "Common/Uncommon",
         "unverified": true
@@ -11748,18 +10243,8 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Everyday Scenes",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Exquisite Ring",
         "rarity": "Common"
-      },
-      {
-        "name": "Fodlan Tea",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Full Sewing Kit",
@@ -11795,22 +10280,12 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Magic-Trick Set",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Mane Ornament",
         "rarity": "Common"
       },
       {
         "name": "Morfis Almanac",
         "rarity": "Common"
-      },
-      {
-        "name": "Morfis Tea",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Niiza Garum",
@@ -11825,23 +10300,8 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Pack of Pastels",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Pastry Cookbook",
         "rarity": "Common"
-      },
-      {
-        "name": "Potted Vegetables",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Protection Figurine",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Rare Spices",
@@ -11853,11 +10313,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       },
       {
         "name": "Rugged Blade",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
-        "name": "School Scandal",
         "rarity": "Common/Uncommon",
         "unverified": true
       },
@@ -11884,16 +10339,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Sturdy Rucksack",
         "rarity": "Common"
-      },
-      {
-        "name": "The Knight’s Suitors",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
-        "name": "Thick Foreign Tome",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Tome from Away",
@@ -11963,22 +10408,12 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "unverified": true
       },
       {
-        "name": "Antique Medal",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Arrowhead Gem",
         "rarity": "Common/Uncommon"
       },
       {
         "name": "Candy Crystals",
         "rarity": "Common"
-      },
-      {
-        "name": "Crafting Knives",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Crimson Ghosh",
@@ -12008,11 +10443,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Morfis Almanac",
         "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Odd Vegetable Seeds",
-        "rarity": "Common/Uncommon",
         "unverified": true
       },
       {
@@ -12057,16 +10487,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
   },
   "Sirocco": {
     "loved": [
-      {
-        "name": "Blue-Rose Bouquet",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Decorative Arrows",
-        "rarity": "Common",
-        "unverified": true
-      },
       {
         "name": "Eastern Earrings",
         "rarity": "Common"
@@ -12139,11 +10559,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Blue Shosh",
         "rarity": "Common"
-      },
-      {
-        "name": "Bow Repair Kit",
-        "rarity": "Common/Uncommon",
-        "unverified": true
       },
       {
         "name": "Brined Fish Guts",
@@ -12287,11 +10702,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "School Scandal",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Secret Ghosh",
         "rarity": "Common"
       },
@@ -12324,11 +10734,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Trader’s Handbook",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Training Bracelet",
         "rarity": "Common"
       },
@@ -12355,11 +10760,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Candy Crystals",
         "rarity": "Common"
-      },
-      {
-        "name": "Eastern Love Story",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Flower Painting",
@@ -12409,11 +10809,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
     ],
     "reallyLiked": [
       {
-        "name": "Ahm Lu Cloth",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Alecto Garum",
         "rarity": "Common/Uncommon"
       },
@@ -12428,11 +10823,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Box of Treats",
         "rarity": "Unknown"
-      },
-      {
-        "name": "Brined Fish Guts",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Ceremonial Spear",
@@ -12637,11 +11027,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Trader’s Handbook",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Village Recipes",
         "rarity": "Common"
       },
@@ -12667,27 +11052,12 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "unverified": true
       },
       {
-        "name": "Blue-Rose Bouquet",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Dual Fish Knives",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Eastern Earrings",
         "rarity": "Common",
         "unverified": true
       },
       {
         "name": "Eastern Love Story",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Ebony Game Board",
         "rarity": "Common",
         "unverified": true
       },
@@ -12715,11 +11085,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "unverified": true
       },
       {
-        "name": "Odd Vegetable Seeds",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Poems of the Greats",
         "rarity": "Common",
         "unverified": true
@@ -12740,11 +11105,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "School Scandal",
         "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
-        "name": "Shield Portrait",
-        "rarity": "Common",
         "unverified": true
       },
       {
@@ -12774,11 +11134,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "unverified": true
       },
       {
-        "name": "Alecto Garum",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Board-Game Tactics",
         "rarity": "Common/Uncommon",
         "unverified": true
@@ -12796,16 +11151,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Common Coffee",
         "rarity": "Common"
-      },
-      {
-        "name": "Concentrated Garum",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Crimson Bull Figure",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Crimson Ghosh",
@@ -12848,11 +11193,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "unverified": true
       },
       {
-        "name": "Garum",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Gaudy Bangle",
         "rarity": "Common",
         "unverified": true
@@ -12875,27 +11215,12 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Jade Panther Figure",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Jamel Milk",
         "rarity": "Common"
       },
       {
-        "name": "Mature Dried Cervi",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Morfis Almanac",
         "rarity": "Common"
-      },
-      {
-        "name": "Niiza Garum",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Orgus Coffee",
@@ -12903,32 +11228,7 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "unverified": true
       },
       {
-        "name": "Outdoor Cooking Set",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Pastry Cookbook",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Pickled Bulbs",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Pickled Vegetables",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Potted Vegetables",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Pure-White Cervi",
         "rarity": "Common",
         "unverified": true
       },
@@ -12967,11 +11267,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Spirit Board Game",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Strong Cervi",
         "rarity": "Common"
       },
@@ -13008,16 +11303,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "unverified": true
       },
       {
-        "name": "Training Bracelet",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Training Pillar",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Training Weights",
         "rarity": "Common"
       },
@@ -13033,11 +11318,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Weak Cervi",
         "rarity": "Common"
-      },
-      {
-        "name": "Yarc Milk",
-        "rarity": "Common",
-        "unverified": true
       }
     ]
   },
@@ -13062,11 +11342,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Eastern Board Game",
         "rarity": "Common"
-      },
-      {
-        "name": "Eastern Love Story",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Ebony Game Board",
@@ -13102,11 +11377,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Rancid Garum",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Solomon Coffee",
         "rarity": "Common"
       },
@@ -13140,11 +11410,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Blue Shosh",
         "rarity": "Common"
-      },
-      {
-        "name": "Brined Fish Guts",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Candy Crystals",
@@ -13192,27 +11457,12 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Huge Fish Eyeball",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Jade Ghosh",
         "rarity": "Common"
       },
       {
-        "name": "Jade Panther Figure",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Light Shosh",
         "rarity": "Common"
-      },
-      {
-        "name": "Magic-Trick Set",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Mature Ghosh",
@@ -13235,16 +11485,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Pegasus Panorama",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
-        "name": "Protection Figurine",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Rare Spices",
         "rarity": "Common"
       },
@@ -13263,11 +11503,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "School Scandal",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Secret Ghosh",
         "rarity": "Common"
       },
@@ -13278,11 +11513,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Sharp Dagger",
         "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
-        "name": "Shield Portrait",
-        "rarity": "Common",
         "unverified": true
       },
       {
@@ -13302,32 +11532,12 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Spirit Board Game",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Strong Seasonings",
         "rarity": "Common"
       },
       {
         "name": "Sun Ghosh",
         "rarity": "Common"
-      },
-      {
-        "name": "The Knight’s Suitors",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
-        "name": "The Works of Dante",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Thick Foreign Tome",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Tome from Away",
@@ -13361,11 +11571,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Portrait of Yu Phas",
         "rarity": "Common"
-      },
-      {
-        "name": "Rancid Garum",
-        "rarity": "Common",
-        "unverified": true
       }
     ],
     "reallyLiked": [
@@ -13395,11 +11600,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Dual Fish Knives",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Eastern Black Silk",
         "rarity": "Common/Uncommon"
       },
@@ -13421,11 +11621,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Joint-Relief Gloves",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Mane Ornament",
         "rarity": "Common"
       },
@@ -13435,28 +11630,8 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "unverified": true
       },
       {
-        "name": "Orgus Coffee",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Rare Spices",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Rugged Blade",
         "rarity": "Common/Uncommon"
-      },
-      {
-        "name": "Sharp Dagger",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
-        "name": "Shield Portrait",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Solomon Coffee",
@@ -13757,11 +11932,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Shield Portrait",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Special “Medicine”",
         "rarity": "Common"
       },
@@ -13779,11 +11949,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Alecto Garum",
         "rarity": "Common/Uncommon"
-      },
-      {
-        "name": "Antique Medal",
-        "rarity": "Common/Uncommon",
-        "unverified": true
       },
       {
         "name": "Aromatic Shosh",
@@ -13927,11 +12092,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Protection Figurine",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Rare Spices",
         "rarity": "Common"
       },
@@ -13946,11 +12106,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Secret Ghosh",
         "rarity": "Common"
-      },
-      {
-        "name": "Sharp Dagger",
-        "rarity": "Common/Uncommon",
-        "unverified": true
       },
       {
         "name": "Sharp Fishhook",
@@ -13999,16 +12154,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Training Pillar",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Training Weights",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Village Recipes",
         "rarity": "Common"
       },
@@ -14033,11 +12178,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
   "Troy": {
     "loved": [
       {
-        "name": "Ebony Game Board",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Fodlan Tea",
         "rarity": "Common"
       },
@@ -14048,11 +12188,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Legendary Garum",
         "rarity": "Common/Uncommon"
-      },
-      {
-        "name": "Poems of the Greats",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Portrait of Yu Phas",
@@ -14080,16 +12215,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Arrowhead Gem",
         "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
-        "name": "Board-Game Tactics",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
-        "name": "Box of Treats",
-        "rarity": "Unknown",
         "unverified": true
       },
       {
@@ -14127,11 +12252,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Fragrant Pastries",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Ginji Cervi",
         "rarity": "Common"
       },
@@ -14156,16 +12276,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Mature Dried Cervi",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Mellow Pastries",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Morfis Almanac",
         "rarity": "Common"
       },
@@ -14176,21 +12286,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Orgus Coffee",
         "rarity": "Common"
-      },
-      {
-        "name": "Pack of Pastels",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Protection Figurine",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Pure-White Cervi",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Rugged Blade",
@@ -14214,18 +12309,8 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Spirit Board Game",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Strong Cervi",
         "rarity": "Common"
-      },
-      {
-        "name": "Thick Foreign Tome",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Tome from Away",
@@ -14235,11 +12320,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Weak Cervi",
         "rarity": "Common"
-      },
-      {
-        "name": "Yarc Milk",
-        "rarity": "Common",
-        "unverified": true
       }
     ]
   },
@@ -14248,11 +12328,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Dual Fish Knives",
         "rarity": "Common"
-      },
-      {
-        "name": "Eastern Love Story",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "History of a Master",
@@ -14331,11 +12406,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "unverified": true
       },
       {
-        "name": "Exquisite Ring",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Flower Painting",
         "rarity": "Common"
       },
@@ -14372,22 +12442,12 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Pegasus Panorama",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Rare Spices",
         "rarity": "Common"
       },
       {
         "name": "Rugged Blade",
         "rarity": "Common/Uncommon"
-      },
-      {
-        "name": "School Scandal",
-        "rarity": "Common/Uncommon",
-        "unverified": true
       },
       {
         "name": "Secret Ghosh",
@@ -14455,11 +12515,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Rancid Garum",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Shield Portrait",
         "rarity": "Common"
       },
@@ -14515,11 +12570,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Eastern Love Story",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Eastern Tea Leaves",
         "rarity": "Common"
       },
@@ -14558,11 +12608,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "unverified": true
       },
       {
-        "name": "School Scandal",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
         "name": "Select Coffee",
         "rarity": "Common"
       },
@@ -14571,18 +12616,8 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Spirit Board Game",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "The Knight’s Suitors",
         "rarity": "Common/Uncommon"
-      },
-      {
-        "name": "The Works of Dante",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Tome from Away",
@@ -14602,11 +12637,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Ebony Game Board",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "History of a Master",
         "rarity": "Common"
       },
@@ -14617,11 +12647,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Meal Voucher",
         "rarity": "Common",
-        "unverified": true
-      },
-      {
-        "name": "Pegasus Panorama",
-        "rarity": "Common/Uncommon",
         "unverified": true
       },
       {
@@ -14807,11 +12832,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Protection Figurine",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Rugged Blade",
         "rarity": "Common/Uncommon",
         "unverified": true
@@ -14839,11 +12859,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Southern Ghosh",
         "rarity": "Common"
-      },
-      {
-        "name": "Spirit Board Game",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Strategy Manuscript",
@@ -14902,22 +12917,12 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common"
       },
       {
-        "name": "Dual Fish Knives",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Eastern Black Silk",
         "rarity": "Common/Uncommon"
       },
       {
         "name": "Eastern Tea Leaves",
         "rarity": "Common"
-      },
-      {
-        "name": "Ebony Game Board",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Flower Painting",
@@ -14954,16 +12959,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "unverified": true
       },
       {
-        "name": "Red Hair Clip",
-        "rarity": "Common/Uncommon",
-        "unverified": true
-      },
-      {
-        "name": "Shield Portrait",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "Tales of Adventure",
         "rarity": "Common"
       }
@@ -14979,22 +12974,12 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common/Uncommon"
       },
       {
-        "name": "Black Tail Feathers",
-        "rarity": "Unknown",
-        "unverified": true
-      },
-      {
         "name": "Candy Crystals",
         "rarity": "Common"
       },
       {
         "name": "Ceremonial Spear",
         "rarity": "Common/Uncommon"
-      },
-      {
-        "name": "Crafting Knives",
-        "rarity": "Common",
-        "unverified": true
       },
       {
         "name": "Crimson Bull Figure",
@@ -15064,11 +13049,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
       {
         "name": "Secret Ghosh",
         "rarity": "Common"
-      },
-      {
-        "name": "Sharp Dagger",
-        "rarity": "Common/Uncommon",
-        "unverified": true
       },
       {
         "name": "Strategy Manuscript",
