@@ -9808,11 +9808,6 @@ export const databaseGiftRecords: Record<string, { loved: { name: string; rarity
         "rarity": "Common/Uncommon"
       },
       {
-        "name": "Dual Fish Knives",
-        "rarity": "Common",
-        "unverified": true
-      },
-      {
         "name": "History of a Master",
         "rarity": "Common"
       },

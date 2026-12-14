@@ -234,3 +234,7 @@ These were the pre-exclusion totals and are superseded by the latest policy belo
 ### Yuphas Temple data restored
 
 Yuphas Temple is eligible again by user instruction dated 2026-11-21. The current endpoint has 3,473 assignments, including 512 explicitly tagged Part III. Those rows are retained in `data/gifts.sqlite` with `source_context=Part III` and excluded from the Part I compilation; Part I/II and unmarked assignments remain eligible.
+
+## Noctula Dual Fish Knives correction (2026-12-13)
+
+The user confirmed that Noctula only Likes Dual Fish Knives. The item was previously an unverified Loved candidate supported only by Dork. It is now recorded as a direct Liked confirmation in [`manual-confirmations.csv`](../data/manual-confirmations.csv), which suppresses the conflicting top-tier source claim. The item is omitted from Noctula's Loved and Really Liked lists in the app.
