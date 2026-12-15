@@ -17,3 +17,4 @@ Dork,Liked,Liked,true,Eligible as a lower-tier consensus vote
 Dork,Neutral,Neutral,true,Eligible as a lower-tier consensus vote
 Dork,Disliked,Disliked,true,Eligible as a lower-tier consensus vote
 Dork,Not known,Unknown,false,Absence of a known reaction is not a reaction assignment
+Rodinia,とても気に入ったようだ！,Really Liked,true,Only generic strong-positive message published by the source; it does not distinguish the app's Loved arrow tier. Tier-capped: it cannot downgrade a multi-source explicit Loved claim.

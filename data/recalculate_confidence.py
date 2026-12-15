@@ -28,6 +28,20 @@ def consolidate():
              AND sr.normalized_tier IN ('Loved','Really Liked','Liked','Neutral','Disliked')"""
     ).fetchall()
 
+    # A source is Loved-capable only if it publishes an eligible Loved tier.
+    # Sources whose strongest label is capped at Really Liked can corroborate
+    # a positive reaction, but they cannot distinguish a one-arrow reaction
+    # from the two-arrow Loved tier.
+    loved_capable_sources = {
+        source for source, in con.execute(
+            """SELECT DISTINCT d.name
+               FROM source_tier_mappings m
+               JOIN data_sources d USING(source_id)
+               WHERE m.normalized_tier='Loved'
+                 AND m.eligible_for_confidence=1"""
+        )
+    }
+
     by_pair_source = defaultdict(lambda: defaultdict(set))
     names_by_pair = {}
     for character_id, gift_id, character, gift, source, tier in source_rows:
@@ -56,6 +70,7 @@ def consolidate():
 
     report = []
     lower_tier_overrides = 0
+    loved_tier_protections = 0
     for key in sorted(candidate_keys):
         character_id, gift_id = key
         character, gift = names_by_pair[key]
@@ -164,6 +179,37 @@ def consolidate():
                 continue
 
         source_names = sorted(selected_sources)
+        # A source capped below Loved cannot distinguish the app's two-arrow
+        # tier. Its Really Liked rows are a lower bound, not affirmative
+        # evidence against an explicit Loved claim. Protect a strict majority
+        # of Loved-capable sources from being downgraded by such sources.
+        # Single-source Loved claims still follow the normal conservative
+        # tie handling, and lower-tier outcomes are not overridden here.
+        explicit_loved = {
+            source for source, source_tier in source_votes.items()
+            if source in loved_capable_sources and source_tier == "Loved"
+        }
+        explicit_really_liked = {
+            source for source, source_tier in source_votes.items()
+            if source in loved_capable_sources and source_tier == "Really Liked"
+        }
+        if (
+            not direct_tier
+            and tier == "Really Liked"
+            and len(explicit_loved) >= MINIMUM_INDEPENDENT_SOURCES
+            and len(explicit_loved) > len(explicit_really_liked)
+        ):
+            tier = "Loved"
+            selected_sources = explicit_loved
+            source_names = sorted(selected_sources)
+            verified = True
+            conflict = True
+            loved_tier_protections += 1
+            note = (
+                "Multi-source explicit Loved claim retained; tier-capped "
+                "sources cannot downgrade it."
+            )
+
         con.execute(
             """INSERT INTO reactions
                (character_id,gift_id,tier,verification_status,eligible_source_count,
@@ -195,6 +241,7 @@ def consolidate():
         "verified": sum(row["verification_status"] == "verified" for row in report),
         "unverified": sum(row["verification_status"] == "unverified" for row in report),
         "lower_tier_overrides": lower_tier_overrides,
+        "loved_tier_protections": loved_tier_protections,
         "directly_confirmed": sum(row["direct_confirmation"] == "true" for row in report),
     }
     con.close()

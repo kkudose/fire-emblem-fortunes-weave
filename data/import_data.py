@@ -8,6 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DB = ROOT / "data/gifts.sqlite"
 RESEARCH = ROOT / "src/research/gift-sources/2026-11-21"
 REFRESH = RESEARCH / "current-refresh"
+RODINIA = ROOT / "src/research/gift-sources/2026-12-14"
 
 SOURCE_INFO = {
     "Game8 JP": (
@@ -39,6 +40,11 @@ SOURCE_INFO = {
         None,
         "community compilation",
         "User-supplied CSV captured 2026-11-21. Confirmed, Consistent, and Inferred reaction rows can count as one Dork source; Suspected and Not known rows do not. Underlying sources are not listed row by row.",
+    ),
+    "Rodinia": (
+        "https://rodinia.blog.fc2.com/blog-entry-1158.html",
+        "personal blog",
+        "Personal playthrough memo captured 2026-12-14; page updated 2026-11-02. The page only labels these rows with とても気に入ったようだ！, mapped conservatively to Really Liked.",
     ),
     "Direct in-game confirmation": (
         None,
@@ -120,6 +126,11 @@ def source_records():
             status=row["source_status"], score=row["source_score_raw"],
             context=row["source_context"], row=int(row["source_row"]),
             character_raw=row["character_raw"], gift_raw=row["gift_raw"])
+
+    for row in read_csv(RODINIA / "rodinia-reactions-mapped.csv"):
+        add("Rodinia", row["character"], row["gift"], row["source_tier_ja"],
+            row=int(row["source_row"]), character_raw=row["character_name_ja"],
+            gift_raw=row["gift_name_ja"])
 
     return records
 
